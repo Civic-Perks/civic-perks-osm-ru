@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.24,"west":48.16,"north":55.25,"east":48.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2131879569",55.24045,48.1687,"","amenity/place_of_worship"],["node/10794416477",55.24567,48.16385,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.27,"west":49.65,"north":60.28,"east":49.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1867061720",60.27442,49.65638,"ДПС","amenity/police"],["node/1871592923",60.27565,49.65662,"","amenity/fuel"]]}

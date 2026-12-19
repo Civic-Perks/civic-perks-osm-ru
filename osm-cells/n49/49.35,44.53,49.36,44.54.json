@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.35,"west":44.53,"north":49.36,"east":44.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7994525248",49.35294,44.53323,"","emergency/water_tank"],["node/5906327920",49.35484,44.53115,"ДПК Малая Ивановка","amenity/fire_station"]]}

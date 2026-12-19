@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.24,"west":48.43,"north":55.25,"east":48.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/801405460",55.24073,48.43563,"","amenity/parking"],["node/4421551043",55.24227,48.43093,"Таиф-НК","amenity/fuel"]]}

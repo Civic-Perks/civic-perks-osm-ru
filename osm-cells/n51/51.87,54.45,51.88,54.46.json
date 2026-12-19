@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.87,"west":54.45,"north":51.88,"east":54.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8993460800",51.87721,54.45815,"","man_made/petroleum_well"],["way/971675818",51.87725,54.45818,"Добыча нефти","landuse/industrial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.36,"west":41.81,"north":48.37,"east":41.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/84052693",48.36163,41.8127,"СТ \"Садовод\"","landuse/allotments"],["node/12534636697",48.36435,41.81447,"Эдельвейс","highway/bus_stop"]]}

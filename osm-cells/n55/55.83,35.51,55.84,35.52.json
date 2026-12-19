@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.83,"west":35.51,"north":55.84,"east":35.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12432339441",55.83809,35.51359,"","amenity/parking"],["way/1343648872",55.83879,35.51412,"Холмецкое кладбище","landuse/cemetery"]]}

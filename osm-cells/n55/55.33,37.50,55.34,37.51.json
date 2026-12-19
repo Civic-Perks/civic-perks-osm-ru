@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.33,"west":37.5,"north":55.34,"east":37.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/240127562",55.33149,37.50109,"Толбинское кладбище","landuse/cemetery"],["node/14263437310",55.33556,37.50948,"","amenity/toilets"]]}

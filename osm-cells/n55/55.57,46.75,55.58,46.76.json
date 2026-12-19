@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.57,"west":46.75,"north":55.58,"east":46.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/142403606",55.57531,46.75115,"Шинеры","landuse/residential"],["node/2316688640",55.57852,46.75207,"","public_transport/stop_position"]]}

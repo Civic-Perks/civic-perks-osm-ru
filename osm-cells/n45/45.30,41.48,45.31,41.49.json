@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.3,"west":41.48,"north":45.31,"east":41.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1579521460",45.30167,41.48999,"","amenity/fuel"],["way/144452402",45.30303,41.48758,"Лидер","landuse/garages"]]}

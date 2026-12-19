@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.12,"west":75.41,"north":55.13,"east":75.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1285244664",55.12116,75.41482,"","amenity/toilets"],["node/1285245531",55.1213,75.41483,"Новопервомайское","highway/bus_stop"]]}

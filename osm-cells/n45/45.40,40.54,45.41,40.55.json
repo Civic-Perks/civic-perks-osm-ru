@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.4,"west":40.54,"north":45.41,"east":40.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/201902871",45.40256,40.54532,"","amenity/driver_training"],["node/349076698",45.40996,40.54666,"ДПС","amenity/police"]]}

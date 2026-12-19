@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.9,"west":55.17,"north":51.91,"east":55.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1976391933",51.9065,55.17261,"","amenity/fuel"],["node/3629549436",51.90797,55.17237,"Кордон","highway/speed_camera"]]}

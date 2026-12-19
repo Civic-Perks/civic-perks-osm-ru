@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.61,"west":39.71,"north":57.62,"east":39.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1750578470",57.61881,39.7147,"","amenity/telephone"],["way/110308380",57.61973,39.71644,"Осовые","landuse/residential"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.39,"west":38.35,"north":55.4,"east":38.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2749344247",55.39008,38.35057,"Школа","highway/bus_stop"],["way/269795297",55.39578,38.35707,"Рыболово","barrier/fence"]]}

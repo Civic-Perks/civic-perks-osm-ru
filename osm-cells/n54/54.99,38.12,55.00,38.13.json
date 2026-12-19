@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.99,"west":38.12,"north":55,"east":38.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/856046473",54.99486,38.12958,"Газовая будка","building/yes"],["node/5822313853",54.99813,38.12525,"","amenity/drinking_water"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.04,"west":37.16,"north":56.05,"east":37.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9221097027",56.04005,37.16258,"","amenity/atm"],["way/1269051368",56.04129,37.16633,"Отвод к АЗС","man_made/pipeline"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.34,"west":39.05,"north":55.35,"east":39.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2809759191",55.34667,39.05916,"Холмы","highway/bus_stop"],["node/2810763307",55.34672,39.05923,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.16,"west":36.6,"north":53.17,"east":36.61},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10705137259",53.16735,36.60086,"ФАП","amenity/hospital"],["node/10705137264",53.168,36.60078,"Чахино","highway/bus_stop"]]}

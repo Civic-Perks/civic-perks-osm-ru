@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.59,"west":41.06,"north":56.6,"east":41.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14323857389",56.59679,41.06999,"","public_transport/stop_position"],["node/5462492615",56.59686,41.06998,"Юшково","highway/bus_stop"]]}

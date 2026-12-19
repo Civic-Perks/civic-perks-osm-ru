@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.24,"west":65.47,"north":57.25,"east":65.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5761192489",57.24468,65.47055,"ДНТ «Тура»","highway/bus_stop"],["way/1008187021",57.24667,65.47673,"СНТ «Пчёлка»","landuse/allotments"]]}

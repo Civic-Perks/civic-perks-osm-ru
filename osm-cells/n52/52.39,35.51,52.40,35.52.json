@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.39,"west":35.51,"north":52.4,"east":35.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5201540474",52.39151,35.51229,"Пов. на Волково","highway/bus_stop"],["way/1219874825",52.39168,35.51644,"","amenity/parking"]]}

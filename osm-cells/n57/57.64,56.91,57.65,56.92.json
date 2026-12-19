@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.64,"west":56.91,"north":57.65,"east":56.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/107167951",57.64503,56.91644,"Трактовая","landuse/residential"],["node/1984010892",57.64778,56.91955,"Трактовая","highway/bus_stop"]]}

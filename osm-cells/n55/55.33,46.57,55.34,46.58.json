@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.33,"west":46.57,"north":55.34,"east":46.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8933654229",55.33545,46.57729,"Речной","public_transport/stop_position"],["node/8933654228",55.33546,46.5772,"Речной","highway/bus_stop"]]}

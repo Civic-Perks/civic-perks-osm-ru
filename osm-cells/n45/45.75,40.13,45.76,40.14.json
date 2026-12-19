@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.75,"west":40.13,"north":45.76,"east":40.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/525350694",45.75402,40.13984,"","aeroway/runway"],["node/5110865717",45.75415,40.13566,"Алексеевская","aeroway/airstrip"]]}

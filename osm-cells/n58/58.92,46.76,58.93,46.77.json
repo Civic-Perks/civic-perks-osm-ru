@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.92,"west":46.76,"north":58.93,"east":46.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8732247341",58.92313,46.76388,"","amenity/parking"],["way/706164028",58.92484,46.76982,"Подстанция \"Вохма\"","power/substation"]]}

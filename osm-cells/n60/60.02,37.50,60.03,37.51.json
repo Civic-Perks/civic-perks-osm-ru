@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.02,"west":37.5,"north":60.03,"east":37.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1462850244",60.0263,37.50886,"Мондомская школа","amenity/school"],["node/8635272074",60.02743,37.50305,"ОмниСДЭК","amenity/parcel_locker"]]}

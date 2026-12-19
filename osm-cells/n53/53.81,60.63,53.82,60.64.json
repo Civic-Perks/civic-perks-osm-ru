@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.81,"west":60.63,"north":53.82,"east":60.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3833736725",53.81235,60.63326,"Поворот на Калиновский","highway/bus_stop"],["node/4031342633",53.81576,60.63364,"М газ","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.55,"west":135.08,"north":48.56,"east":135.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2518355800",48.55035,135.0862,"Роснефть","amenity/fuel"],["way/310971388",48.55527,135.08329,"Амур","power/substation"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.02,"west":36.2,"north":53.03,"east":36.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10712181873",53.02586,36.20661,"","amenity/parking"],["way/298758694",53.02797,36.20842,"Иоанно-Богословское кладбище","landuse/cemetery"]]}

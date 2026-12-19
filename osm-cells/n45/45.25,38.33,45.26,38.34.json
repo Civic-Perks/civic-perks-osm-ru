@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.25,"west":38.33,"north":45.26,"east":38.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4774301916",45.25247,38.3303,"","emergency/fire_hydrant"],["way/791141136",45.25413,38.33391,"","public_transport/platform"]]}

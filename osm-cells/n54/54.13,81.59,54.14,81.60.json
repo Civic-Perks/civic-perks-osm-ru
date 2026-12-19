@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.13,"west":81.59,"north":54.14,"east":81.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/874959342",54.13016,81.59748,"Паромная переправа","building/office"],["node/417775429",54.13147,81.59957,"Чингис","amenity/ferry_terminal"]]}

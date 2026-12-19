@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.02,"west":34.45,"north":54.03,"east":34.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14020012283",54.02007,34.45615,"Павшим в годы ВОВ","historic/memorial"],["way/1539753519",54.02756,34.45984,"ФАП","amenity/doctors"]]}

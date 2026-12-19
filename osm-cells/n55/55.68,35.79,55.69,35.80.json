@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.68,"west":35.79,"north":55.69,"east":35.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/636503243",55.68683,35.79677,"Милятинское кладбище","landuse/cemetery"],["node/3503616484",55.68923,35.79939,"","man_made/water_tower"]]}

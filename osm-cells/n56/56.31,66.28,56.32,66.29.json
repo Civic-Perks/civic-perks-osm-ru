@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.31,"west":66.28,"north":56.32,"east":66.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2388723640",56.3113,66.28189,"Восточная","amenity/fuel"],["way/230360540",56.31218,66.28277,"","amenity/bus_station"]]}

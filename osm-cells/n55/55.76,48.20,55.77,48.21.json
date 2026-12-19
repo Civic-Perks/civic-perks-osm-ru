@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.76,"west":48.2,"north":55.77,"east":48.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9144579452",55.76268,48.20429,"Тюрлема","public_transport/stop_position"],["node/9144579451",55.76281,48.2044,"Тюрлема","highway/bus_stop"]]}

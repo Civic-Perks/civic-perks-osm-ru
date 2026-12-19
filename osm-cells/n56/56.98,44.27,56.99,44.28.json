@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.98,"west":44.27,"north":56.99,"east":44.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/737678246",56.98025,44.27184,"","amenity/townhall"],["node/6388258487",56.98141,44.274,"Фундриково","highway/bus_stop"]]}

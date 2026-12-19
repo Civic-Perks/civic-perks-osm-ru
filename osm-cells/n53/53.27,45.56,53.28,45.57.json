@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.27,"west":45.56,"north":53.28,"east":45.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14170123236",53.27653,45.56309,"","public_transport/stop_position"],["node/4874219620",53.27662,45.56309,"Тумолейка","highway/bus_stop"]]}

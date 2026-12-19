@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.75,"west":39.92,"north":45.76,"east":39.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1949737276",45.75474,39.92444,"Газпром","amenity/fuel"],["node/4182139739",45.75475,39.92485,"ПВ-250м3","emergency/water_tank"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.38,"west":104.14,"north":52.39,"east":104.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/685531155",52.38128,104.14437,"2-й городок","landuse/residential"],["node/11436019958",52.38583,104.14757,"","amenity/fire_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.45,"west":55.76,"north":52.46,"east":55.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/819788783",52.45503,55.76003,"Якут","natural/water"],["node/7295180885",52.45526,55.7626,"якутский грязевой источник","amenity/shower"]]}

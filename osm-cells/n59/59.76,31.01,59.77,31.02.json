@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.76,"west":31.01,"north":59.77,"east":31.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12249085111",59.76009,31.01453,"","man_made/tower"],["way/104752070",59.76591,31.01784,"Лесное кладбище","landuse/cemetery"]]}

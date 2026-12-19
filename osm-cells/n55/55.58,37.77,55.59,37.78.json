@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.58,"west":37.77,"north":55.59,"east":37.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1722850502",55.58095,37.77015,"","amenity/parking"],["way/79057439",55.58643,37.77554,"Верхний Картинский пруд","natural/water"]]}

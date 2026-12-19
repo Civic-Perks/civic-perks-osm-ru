@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.77,"west":47.27,"north":45.78,"east":47.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9307194520",45.77109,47.27662,"Поворот на Бударино","highway/bus_stop"],["node/9307194521",45.77126,47.27667,"","amenity/toilets"]]}

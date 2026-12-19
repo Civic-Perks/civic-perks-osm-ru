@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.15,"west":82.21,"north":51.16,"east":82.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/168182931",51.15728,82.21127,"Старое кладбище","landuse/cemetery"],["node/8398111344",51.15745,82.21518,"","man_made/water_tower"]]}

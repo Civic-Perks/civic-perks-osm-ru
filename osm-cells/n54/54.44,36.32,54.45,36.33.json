@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.44,"west":36.32,"north":54.45,"east":36.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4067074176",54.44173,36.32694,"","public_transport/stop_position"],["node/4067080901",54.44178,36.327,"Лесная Поляна","highway/bus_stop"]]}

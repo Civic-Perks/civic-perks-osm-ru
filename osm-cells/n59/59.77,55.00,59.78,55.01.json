@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.77,"west":55,"north":59.78,"east":55.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4766234293",59.77049,55.00697,"Сбербанк","amenity/bank"],["way/257061244",59.7764,55.00938,"","amenity/grave_yard"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.25,"west":55.06,"north":55.26,"east":55.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2394880880",55.25045,55.06921,"Марс","public_transport/stop_position"],["node/2394880881",55.25045,55.06929,"Марс","highway/bus_stop"]]}

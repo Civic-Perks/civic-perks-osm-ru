@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.76,"west":82.2,"north":52.77,"east":82.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9864076563",52.76033,82.20559,"","amenity/fuel"],["way/1075547808",52.76059,82.20535,"склад ГСМ","landuse/industrial"]]}

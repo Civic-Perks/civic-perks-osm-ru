@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.32,"west":132.06,"north":44.33,"east":132.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1549888138",44.32159,132.06769,"","amenity/vehicle_ramp"],["node/1256192525",44.32747,132.06996,"Благодатное","highway/bus_stop"]]}

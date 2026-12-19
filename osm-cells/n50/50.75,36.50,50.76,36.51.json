@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.75,"west":36.5,"north":50.76,"east":36.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9251298593",50.75723,36.5096,"Зверохозяйство","highway/bus_stop"],["way/493868000",50.75789,36.50837,"СТ \"Зенит\"","landuse/allotments"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.94,"west":103,"north":55.95,"east":103.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2468072445",55.94197,103.00611,"Шумилово","amenity/ferry_terminal"],["way/527617100",55.94228,103.00653,"","man_made/pier"]]}

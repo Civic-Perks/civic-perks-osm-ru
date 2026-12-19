@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.99,"west":38.48,"north":55,"east":38.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3106663636",54.9925,38.48913,"Ледово","highway/bus_stop"],["way/305955595",54.99251,38.48923,"","public_transport/platform"]]}

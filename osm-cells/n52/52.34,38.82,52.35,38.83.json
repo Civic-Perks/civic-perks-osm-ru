@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.34,"west":38.82,"north":52.35,"east":38.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/174752125",52.34759,38.82198,"Часовня","amenity/place_of_worship"],["node/1854185091",52.34765,38.82109,"Часовня","highway/bus_stop"]]}

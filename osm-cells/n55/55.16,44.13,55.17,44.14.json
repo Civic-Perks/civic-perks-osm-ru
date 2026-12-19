@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.16,"west":44.13,"north":55.17,"east":44.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/207977100",55.16503,44.13243,"Новое кладбище","barrier/fence"],["node/2182436029",55.16605,44.13062,"","public_transport/stop_position"]]}

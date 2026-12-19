@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.29,"west":43.49,"north":56.3,"east":43.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1585245324",56.29948,43.49932,"","amenity/parking"],["node/1585245318",56.29961,43.49974,"БМП-2","historic/technical_monument"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.2,"west":39.75,"north":45.21,"east":39.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3120313702",45.20415,39.75003,"ТП 743","power/substation"],["way/691750082",45.20616,39.75359,"","amenity/bus_station"]]}

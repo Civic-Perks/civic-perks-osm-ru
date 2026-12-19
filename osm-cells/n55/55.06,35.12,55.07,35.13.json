@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.06,"west":35.12,"north":55.07,"east":35.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6123555886",55.06339,35.12441,"","amenity/drinking_water"],["node/2266051629",55.06858,35.12494,"Павловский ФАП","amenity/doctors"]]}

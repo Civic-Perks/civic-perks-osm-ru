@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.43,"west":37.66,"north":55.44,"east":37.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11053421660",55.43713,37.66239,"","amenity/parking"],["way/236565211",55.43933,37.66154,"Борисоглебский погост","landuse/cemetery"]]}

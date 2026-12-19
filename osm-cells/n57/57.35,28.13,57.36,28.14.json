@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.35,"west":28.13,"north":57.36,"east":28.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/848415826",57.35712,28.13967,"Кахново","landuse/residential"],["node/2932379929",57.35831,28.13565,"ФАП д. Кахново","amenity/doctors"]]}

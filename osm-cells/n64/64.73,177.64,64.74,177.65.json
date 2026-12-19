@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.73,"west":177.64,"north":64.74,"east":177.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/964793335",64.73613,177.6403,"","amenity/ferry_terminal"],["node/11299370038",64.73754,177.64073,"8-й причал","highway/bus_stop"]]}

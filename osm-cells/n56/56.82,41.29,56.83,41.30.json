@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.82,"west":41.29,"north":56.83,"east":41.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/177011785",56.82213,41.29061,"Юркино","landuse/residential"],["node/487671651",56.82659,41.2901,"","public_transport/stop_position"]]}

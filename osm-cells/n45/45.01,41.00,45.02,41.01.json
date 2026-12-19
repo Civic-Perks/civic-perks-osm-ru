@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.01,"west":41,"north":45.02,"east":41.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/151966837",45.01717,41.00201,"Южный","landuse/residential"],["node/3455821981",45.01758,41.00213,"ПВ 250","emergency/water_tank"]]}

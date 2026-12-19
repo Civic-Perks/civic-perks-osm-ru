@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.54,"west":40.15,"north":45.55,"east":40.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3248449182",45.54772,40.15177,"","amenity/fuel"],["way/133454327",45.54838,40.15146,"Пожарная часть № 151","amenity/fire_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.57,"west":38.94,"north":52.58,"east":38.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2986642396",52.57925,38.94907,"","public_transport/stop_position"],["node/2986642398",52.5794,38.94903,"Донское","highway/bus_stop"]]}

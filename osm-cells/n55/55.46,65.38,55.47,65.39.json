@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.46,"west":65.38,"north":55.47,"east":65.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/897001373",55.46339,65.384,"","amenity/parking"],["node/10908045564",55.46583,65.38219,"Шанс","amenity/animal_shelter"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.05,"west":37.75,"north":45.06,"east":37.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/228027624",45.05088,37.75626,"Пролетарский","landuse/residential"],["node/3761634055",45.0579,37.75122,"ПВ-20м3","emergency/water_tank"]]}

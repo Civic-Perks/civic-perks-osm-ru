@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.29,"west":113.29,"north":50.3,"east":113.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11446624449",50.29412,113.29986,"ЦРБ","highway/bus_stop"],["way/258500322",50.2972,113.29678,"Северная","amenity/fuel"]]}

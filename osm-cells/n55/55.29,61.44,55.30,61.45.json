@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.29,"west":61.44,"north":55.3,"east":61.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/910878411",55.29096,61.44194,"","amenity/parking"],["way/92932664",55.29154,61.44839,"Шлакоотвал ЧМК","landuse/landfill"]]}

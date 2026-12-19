@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.24,"west":37.75,"north":50.25,"east":37.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/749138917",50.24372,37.75382,"Песчаный каръер","landuse/quarry"],["node/7005706552",50.24859,37.75607,"","amenity/bus_station"]]}

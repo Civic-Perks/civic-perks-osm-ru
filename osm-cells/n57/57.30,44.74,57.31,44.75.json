@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.3,"west":44.74,"north":57.31,"east":44.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6389124525",57.30096,44.74478,"","amenity/parking"],["way/317367034",57.30096,44.74756,"ФКУ ИК-6","amenity/prison"]]}

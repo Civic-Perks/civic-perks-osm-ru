@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.22,"west":29.58,"north":60.23,"east":29.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1869601743",60.22231,29.58498,"","historic/boundary_stone"],["node/2705508670",60.22294,29.58945,"3-й километр","highway/bus_stop"]]}

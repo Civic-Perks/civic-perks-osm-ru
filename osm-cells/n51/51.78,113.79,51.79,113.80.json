@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.78,"west":113.79,"north":51.79,"east":113.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12232845444",51.78015,113.79143,"","public_transport/stop_position"],["node/11428462725",51.78022,113.79157,"Лесхоз","highway/bus_stop"]]}

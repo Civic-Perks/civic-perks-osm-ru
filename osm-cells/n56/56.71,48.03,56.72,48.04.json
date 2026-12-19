@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.71,"west":48.03,"north":56.72,"east":48.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4172009287",56.71309,48.03597,"","man_made/water_tower"],["way/441566771",56.71615,48.03018,"ФАП","amenity/health_post"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.42,"west":41.95,"north":51.43,"east":41.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/402678084",51.42872,41.95784,"Пост ДПС","amenity/police"],["node/402678085",51.42936,41.95782,"Роснефть","amenity/fuel"]]}

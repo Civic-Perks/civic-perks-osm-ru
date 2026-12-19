@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.2,"west":61.69,"north":55.21,"east":61.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6929787550",55.2094,61.69125,"ФАП","amenity/doctors"],["way/339118545",55.20949,61.69152,"Детский сад Колобок","amenity/kindergarten"]]}

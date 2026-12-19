@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.39,"west":41.21,"north":57.4,"east":41.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4436497139",57.39088,41.21923,"","public_transport/stop_position"],["node/4436496280",57.39096,41.21951,"Васильевское","highway/bus_stop"]]}

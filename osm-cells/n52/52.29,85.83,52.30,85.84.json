@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.29,"west":85.83,"north":52.3,"east":85.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13059242796",52.29639,85.83055,"","public_transport/stop_position"],["node/9127259707",52.29643,85.8308,"Быстрянка","highway/bus_stop"]]}

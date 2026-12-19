@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.31,"west":43.78,"north":56.32,"east":43.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1145383044",56.3101,43.78866,"Лукойл","amenity/fuel"],["way/62080027",56.31955,43.78661,"","aeroway/taxiway"]]}

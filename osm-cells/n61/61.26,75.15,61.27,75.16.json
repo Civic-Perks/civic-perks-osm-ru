@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.26,"west":75.15,"north":61.27,"east":75.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1415652533",61.26265,75.15288,"","amenity/fuel"],["way/585410385",61.26989,75.15211,"","man_made/pipeline"]]}

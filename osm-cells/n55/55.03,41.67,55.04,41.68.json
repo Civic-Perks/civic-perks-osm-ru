@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.03,"west":41.67,"north":55.04,"east":41.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/98866916",55.03614,41.67252,"Фомино","landuse/residential"],["node/11800428703",55.03678,41.6715,"","public_transport/platform"]]}

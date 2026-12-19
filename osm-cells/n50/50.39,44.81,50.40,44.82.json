@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.39,"west":44.81,"north":50.4,"east":44.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1065863286",50.39743,44.8119,"Слюсарево","power/substation"],["node/8887003317",50.39815,44.81271,"","amenity/charging_station"]]}

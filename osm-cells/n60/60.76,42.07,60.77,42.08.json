@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.76,"west":42.07,"north":60.77,"east":42.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1381772767",60.76161,42.07572,"","amenity/telephone"],["way/203627322",60.76352,42.07838,"Ексинское","landuse/residential"]]}

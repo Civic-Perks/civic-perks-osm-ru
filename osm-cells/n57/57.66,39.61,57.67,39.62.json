@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.66,"west":39.61,"north":57.67,"east":39.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/53214539",57.66808,39.61617,"Смена","landuse/residential"],["node/5646299778",57.66993,39.61898,"Спасские дачи","highway/bus_stop"]]}

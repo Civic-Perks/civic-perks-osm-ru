@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.06,"west":41.05,"north":45.07,"east":41.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3717418791",45.06002,41.05069,"Прочноокопский","railway/halt"],["way/1237085535",45.06071,41.05,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.99,"west":48.89,"north":57,"east":48.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10617363856",56.99501,48.89083,"","public_transport/stop_position"],["way/391381673",56.99551,48.89274,"","amenity/kindergarten"]]}

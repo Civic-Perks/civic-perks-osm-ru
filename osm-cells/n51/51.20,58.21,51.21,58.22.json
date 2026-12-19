@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.2,"west":58.21,"north":51.21,"east":58.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/658043000",51.203,58.21835,"КПП","amenity/checkpoint"],["node/8720302701",51.20885,58.21015,"","man_made/survey_point"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.11,"west":46.25,"north":52.12,"east":46.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3692192011",52.11432,46.25094,"Нечаевка","highway/bus_stop"],["way/492244173",52.11782,46.25277,"Нечаевское кладбище","landuse/cemetery"]]}

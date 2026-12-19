@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.85,"west":46.07,"north":52.86,"east":46.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/130443757",52.85263,46.07684,"Сырзавод","landuse/industrial"],["node/1436709326",52.85431,46.07778,"","amenity/fire_station"]]}

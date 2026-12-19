@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.7,"west":45.2,"north":55.71,"east":45.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/420565892",55.70481,45.20522,"Старое кладбище","landuse/cemetery"],["node/9825992743",55.70973,45.20883,"","public_transport/stop_position"]]}

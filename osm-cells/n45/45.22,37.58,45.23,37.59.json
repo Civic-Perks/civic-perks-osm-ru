@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.22,"west":37.58,"north":45.23,"east":37.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2526288733",45.22104,37.58552,"","emergency/fire_hydrant"],["way/250074997",45.22195,37.58501,"Детский сад № 16","amenity/kindergarten"]]}

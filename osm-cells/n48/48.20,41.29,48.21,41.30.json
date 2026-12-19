@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.2,"west":41.29,"north":48.21,"east":41.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2761901648",48.20241,41.29031,"Пожарная часть","amenity/fire_station"],["node/2171852091",48.20265,41.29262,"АГЗС","amenity/fuel"]]}

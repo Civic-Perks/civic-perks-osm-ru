@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.23,"west":41.55,"north":44.24,"east":41.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12234261501",44.23811,41.55652,"Стуканов","highway/bus_stop"],["way/324505400",44.23892,41.55918,"КФХ","landuse/farmyard"]]}

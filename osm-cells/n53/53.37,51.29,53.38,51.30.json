@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.37,"west":51.29,"north":53.38,"east":51.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/533330024",53.37434,51.2976,"Александр","building/yes"],["node/12556190891",53.37444,51.29793,"Привет","highway/bus_stop"]]}

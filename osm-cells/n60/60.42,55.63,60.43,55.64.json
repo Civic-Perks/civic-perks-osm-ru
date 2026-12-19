@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.42,"west":55.63,"north":60.43,"east":55.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12421736918",60.42653,55.63861,"","man_made/tower"],["way/1346094262",60.42761,55.63964,"Пожарный водоём","emergency/fire_water_pond"]]}

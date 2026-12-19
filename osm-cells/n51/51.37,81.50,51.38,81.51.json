@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.37,"west":81.5,"north":51.38,"east":81.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1333140855",51.37849,81.50475,"Дом культуры","building/yes"],["node/2317827746",51.37906,81.5065,"ФАП","amenity/hospital"]]}

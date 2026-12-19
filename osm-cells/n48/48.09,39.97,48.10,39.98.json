@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.09,"west":39.97,"north":48.1,"east":39.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/723736774",48.09323,39.97488,"ВЭС \"Гуково-1\"","landuse/industrial"],["node/6764954001",48.09551,39.97707,"ВЭУ-16","power/generator"]]}

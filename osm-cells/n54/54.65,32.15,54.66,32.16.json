@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.65,"west":32.15,"north":54.66,"east":32.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/303838310",54.65863,32.15963,"Роснефть","amenity/fuel"],["way/870498588",54.65938,32.15405,"Талашкино","power/substation"]]}

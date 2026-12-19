@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.65,"west":43.21,"north":50.66,"east":43.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3428673931",50.65649,43.21621,"","emergency/fire_hydrant"],["way/115643841",50.65684,43.21974,"Безречный","landuse/residential"]]}

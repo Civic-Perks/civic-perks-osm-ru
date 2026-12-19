@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.97,"west":138.82,"north":52.98,"east":138.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10973276511",52.97612,138.82394,"Аэропорт","highway/bus_stop"],["way/368401825",52.97804,138.82312,"","aeroway/runway"]]}

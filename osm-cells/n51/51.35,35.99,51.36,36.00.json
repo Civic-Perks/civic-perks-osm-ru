@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.35,"west":35.99,"north":51.36,"east":36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/454288325",51.35456,35.99658,"Мастерские","landuse/industrial"],["node/4508601145",51.35706,35.99937,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.43,"west":35.93,"north":55.44,"east":35.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5548310999",55.43133,35.9317,"Правление СНТ","amenity/townhall"],["way/119155662",55.43229,35.93234,"СНТ «Радуга»","landuse/allotments"]]}

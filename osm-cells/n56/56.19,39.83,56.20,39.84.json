@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.19,"west":39.83,"north":56.2,"east":39.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/199290315",56.19835,39.83477,"Шуново","landuse/residential"],["node/9152078043",56.19952,39.83925,"Щуново","highway/bus_stop"]]}

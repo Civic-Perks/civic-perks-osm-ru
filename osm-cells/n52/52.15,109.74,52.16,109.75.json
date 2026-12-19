@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.15,"west":109.74,"north":52.16,"east":109.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1249592687",52.15322,109.74707,"Позная","amenity/cafe"],["way/533595836",52.15431,109.74475,"ГБУЗ Хоринская ЦРБ","amenity/hospital"]]}

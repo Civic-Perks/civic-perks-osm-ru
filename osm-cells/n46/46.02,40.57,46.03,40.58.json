@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.02,"west":40.57,"north":46.03,"east":40.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/139612557",46.02558,40.57167,"Северный","landuse/residential"],["node/4202185475",46.02569,40.57162,"ВНБ15м3","emergency/yes"]]}

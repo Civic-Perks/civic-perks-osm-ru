@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.66,"west":38.82,"north":45.67,"east":38.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/83804164",45.66789,38.82269,"Димитрова","landuse/residential"],["node/12003981500",45.66968,38.82179,"","amenity/parking"]]}

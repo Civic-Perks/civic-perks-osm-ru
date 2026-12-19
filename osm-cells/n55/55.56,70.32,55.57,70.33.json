@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.56,"west":70.32,"north":55.57,"east":70.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1047028624",55.569,70.32043,"Поля для с/х","landuse/farmland"],["node/9628065559",55.56955,70.32033,"","amenity/hospital"]]}

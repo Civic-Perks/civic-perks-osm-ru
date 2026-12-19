@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.54,"west":39.67,"north":52.55,"east":39.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7795148423",52.54494,39.67928,"тупик 24","railway/buffer_stop"],["way/285152654",52.54666,39.67647,"Металлургическая","barrier/wall"]]}

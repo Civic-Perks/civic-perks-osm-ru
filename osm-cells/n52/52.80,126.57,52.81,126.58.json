@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.8,"west":126.57,"north":52.81,"east":126.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1844879662",52.80534,126.57778,"","amenity/parking"],["node/1844879641",52.80561,126.57852,"Поворот на Ушумун","highway/bus_stop"]]}

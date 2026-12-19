@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.3,"west":29.94,"north":56.31,"east":29.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2908823201",56.30953,29.94919,"ФАП д. Станьково","amenity/doctors"],["way/875090224",56.30969,29.94924,"","amenity/hospital"]]}

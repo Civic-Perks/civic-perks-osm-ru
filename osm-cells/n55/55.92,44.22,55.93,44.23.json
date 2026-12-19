@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.92,"west":44.22,"north":55.93,"east":44.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/60259768",55.9252,44.22903,"Новое Жедрино","landuse/residential"],["node/2297317761",55.92984,44.22271,"","public_transport/stop_position"]]}

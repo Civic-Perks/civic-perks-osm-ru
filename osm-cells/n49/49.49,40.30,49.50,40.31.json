@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.49,"west":40.3,"north":49.5,"east":40.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9502012639",49.49772,40.30245,"ФАП","amenity/hospital"],["node/9501032907",49.49966,40.30201,"Сбербанк","amenity/bank"]]}

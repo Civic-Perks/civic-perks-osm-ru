@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.61,"west":107.89,"north":50.62,"east":107.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11593569573",50.61414,107.89484,"Поселье","highway/bus_stop"],["way/377576823",50.61478,107.89315,"","amenity/school"]]}

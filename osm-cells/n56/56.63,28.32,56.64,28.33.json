@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.63,"west":28.32,"north":56.64,"east":28.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/851817614",56.63369,28.32698,"Орлово-2","landuse/residential"],["node/8150730687",56.63541,28.32674,"Орлово","highway/bus_stop"]]}

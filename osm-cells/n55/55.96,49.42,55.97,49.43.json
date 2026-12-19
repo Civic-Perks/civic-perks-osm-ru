@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.96,"west":49.42,"north":55.97,"east":49.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2209246743",55.96778,49.42059,"Бирюли","public_transport/stop_position"],["way/210895401",55.9678,49.42071,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.26,"west":43.26,"north":55.27,"east":43.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13516715466",55.26279,43.26524,"","public_transport/stop_position"],["node/6412609168",55.26286,43.26519,"Ризадеево","highway/bus_stop"]]}

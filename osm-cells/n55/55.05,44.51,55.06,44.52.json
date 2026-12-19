@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.05,"west":44.51,"north":55.06,"east":44.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/489843848",55.05159,44.51365,"Новое кладбище","landuse/cemetery"],["way/593510349",55.05535,44.51177,"Городская свалка","landuse/landfill"]]}

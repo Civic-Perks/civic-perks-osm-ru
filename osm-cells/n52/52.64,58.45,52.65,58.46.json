@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.64,"west":58.45,"north":52.65,"east":58.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10902254001",52.64256,58.45753,"","amenity/drinking_water"],["way/545395339",52.64289,58.45504,"Галеево","landuse/residential"]]}

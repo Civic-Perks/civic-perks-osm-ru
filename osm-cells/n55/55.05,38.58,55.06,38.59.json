@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.05,"west":38.58,"north":55.06,"east":38.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/773888737",55.05154,38.58056,"Гололобово","highway/bus_stop"],["way/304644041",55.05158,38.58066,"","public_transport/platform"]]}

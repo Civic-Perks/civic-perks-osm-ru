@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.08,"west":41.04,"north":45.09,"east":41.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/222804222",45.08603,41.04328,"СТФ","landuse/farmyard"],["node/3479489185",45.08714,41.04114,"ВНБ-10 м.куб.","emergency/yes"]]}

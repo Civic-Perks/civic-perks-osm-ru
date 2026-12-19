@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.94,"west":57.09,"north":55.95,"east":57.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8956373205",55.94852,57.09627,"","amenity/post_office"],["way/520665703",55.94897,57.09988,"Стадион","leisure/stadium"]]}

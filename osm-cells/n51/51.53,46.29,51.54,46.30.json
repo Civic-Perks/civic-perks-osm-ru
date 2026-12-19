@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.53,"west":46.29,"north":51.54,"east":46.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/976122962",51.53125,46.29006,"Роснефть","amenity/fuel"],["node/9033268820",51.5316,46.29036,"","amenity/toilets"]]}

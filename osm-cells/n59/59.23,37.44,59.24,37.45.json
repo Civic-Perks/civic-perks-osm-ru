@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.23,"west":37.44,"north":59.24,"east":37.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/204345708",59.23252,37.44922,"Михайлово","landuse/residential"],["node/863207513",59.23303,37.44878,"","amenity/fast_food"]]}

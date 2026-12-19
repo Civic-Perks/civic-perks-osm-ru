@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.45,"west":44.77,"north":48.46,"east":44.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1270336527",48.45965,44.77954,"ГИБДД","amenity/police"],["way/1547593360",48.45967,44.7791,"","amenity/parking"]]}

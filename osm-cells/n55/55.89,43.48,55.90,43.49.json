@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.89,"west":43.48,"north":55.9,"east":43.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/131847768",55.89588,43.48285,"Шарголи","landuse/residential"],["node/5186753302",55.89852,43.48806,"","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.51,"west":36.45,"north":58.52,"east":36.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7800876653",58.5161,36.4506,"","amenity/hunting_stand"],["way/1246044665",58.51629,36.45004,"Охотничья поляна","landuse/meadow"]]}

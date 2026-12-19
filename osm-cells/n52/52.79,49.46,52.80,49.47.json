@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.79,"west":49.46,"north":52.8,"east":49.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6079821284",52.79422,49.46089,"ФАП","amenity/doctors"],["way/647375133",52.79428,49.46086,"Преображенская школа","amenity/school"]]}

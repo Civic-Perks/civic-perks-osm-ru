@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.13,"west":38.54,"north":55.14,"east":38.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/742200570",55.13988,38.54879,"Комсомольская","highway/bus_stop"],["way/269509124",55.13995,38.54882,"","public_transport/platform"]]}

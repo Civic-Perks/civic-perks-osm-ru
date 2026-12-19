@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.49,"west":43.62,"north":50.5,"east":43.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8032457165",50.49477,43.62993,"Пожарный Водоем","emergency/water_tank"],["node/8032457166",50.49588,43.6242,"","emergency/fire_hydrant"]]}

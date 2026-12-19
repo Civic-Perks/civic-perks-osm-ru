@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.24,"west":95.82,"north":56.25,"east":95.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5208484932",56.24242,95.82983,"","amenity/toilets"],["node/5208484928",56.24253,95.82998,"Ловать","highway/bus_stop"]]}

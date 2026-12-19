@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.82,"west":68.83,"north":59.83,"east":68.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1042057151",59.82177,68.83053,"Аэропорт МВЛ Болчары","aeroway/aerodrome"],["way/376406468",59.82438,68.83195,"","aeroway/runway"]]}

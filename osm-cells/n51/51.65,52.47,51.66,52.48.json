@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.65,"west":52.47,"north":51.66,"east":52.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4123865677",51.65315,52.4775,"","amenity/cafe"],["way/651485790",51.65505,52.47825,"","amenity/school"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.07,"west":38.07,"north":59.08,"east":38.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9383309652",59.07108,38.07986,"Поворот на Лапач","highway/bus_stop"],["way/1017303660",59.07505,38.0749,"СТ Крот","landuse/allotments"]]}

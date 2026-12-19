@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.82,"west":31.08,"north":59.83,"east":31.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7475568364",59.82401,31.08703,"Пункт заправки газовых баллонов","shop/gas"],["node/13142245820",59.82412,31.08676,"","amenity/fuel"]]}

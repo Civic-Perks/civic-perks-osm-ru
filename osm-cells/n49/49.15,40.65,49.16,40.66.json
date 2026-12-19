@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.15,"west":40.65,"north":49.16,"east":40.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5732301582",49.1544,40.65716,"Лозовая","natural/water"],["way/1004782795",49.15814,40.65446,"Пожарная часть №240","amenity/fire_station"]]}

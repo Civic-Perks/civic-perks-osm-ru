@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.76,"west":41.16,"north":49.77,"east":41.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/217822180",49.76796,41.16402,"Гормиловский","landuse/residential"],["node/6584042898",49.76812,41.16404,"","public_transport/platform"]]}

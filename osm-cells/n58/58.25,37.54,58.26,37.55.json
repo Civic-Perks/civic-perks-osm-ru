@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.25,"west":37.54,"north":58.26,"east":37.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/206274029",58.25138,37.54628,"ферма","building/yes"],["node/7432283520",58.25249,37.54198,"Куфтырево","highway/bus_stop"]]}

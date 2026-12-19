@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.39,"west":59.46,"north":55.4,"east":59.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/118256779",55.39232,59.46836,"Бывшая свалка","landuse/landfill"],["node/5334348041",55.39996,59.46663,"Движенец","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.88,"west":39.63,"north":49.89,"east":39.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/127853631",49.88868,39.63244,"Михайловка","landuse/residential"],["node/1575406005",49.88996,39.63965,"Михайловка","highway/bus_stop"]]}

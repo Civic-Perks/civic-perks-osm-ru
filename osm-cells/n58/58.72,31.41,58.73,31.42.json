@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.72,"west":31.41,"north":58.73,"east":31.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4549414369",58.72258,31.41189,"Автогаз АГЗС","amenity/fuel"],["node/1700235219",58.72521,31.41192,"Тютицы","highway/bus_stop"]]}

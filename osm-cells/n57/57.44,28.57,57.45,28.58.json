@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.44,"west":28.57,"north":57.45,"east":28.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/528423886",57.44353,28.5735,"Алексеевка","landuse/residential"],["node/2932420666",57.44468,28.57382,"ФАП д. Алексеевка","amenity/doctors"]]}

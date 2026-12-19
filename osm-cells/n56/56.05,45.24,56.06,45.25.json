@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.05,"west":45.24,"north":56.06,"east":45.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3294517805",56.05334,45.24966,"","public_transport/stop_position"],["node/2564050741",56.05342,45.24958,"Асташиха","highway/bus_stop"]]}

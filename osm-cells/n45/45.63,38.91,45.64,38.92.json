@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.63,"west":38.91,"north":45.64,"east":38.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/595318363",45.63013,38.91242,"","amenity/parking"],["node/4828193529",45.63029,38.91806,"АГЗС","amenity/fuel"]]}

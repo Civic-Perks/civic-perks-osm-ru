@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.01,"west":38.54,"north":55.02,"east":38.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5863072577",55.0113,38.54138,"","amenity/drinking_water"],["way/365180088",55.01272,38.54498,"Туменская","power/substation"]]}

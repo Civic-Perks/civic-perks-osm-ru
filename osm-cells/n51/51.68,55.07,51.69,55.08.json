@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.68,"west":55.07,"north":51.69,"east":55.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1583572963",51.68836,55.07586,"Пост ДПС на Донгузской","amenity/police"],["way/231947879",51.68898,55.07778,"Газпром","amenity/fuel"]]}

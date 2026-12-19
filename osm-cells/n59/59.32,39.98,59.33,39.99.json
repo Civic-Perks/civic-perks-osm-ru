@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.32,"west":39.98,"north":59.33,"east":39.99},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1524864603",59.32698,39.98815,"","amenity/fuel"],["node/7154480768",59.32864,39.9898,"Фофанцево","highway/bus_stop"]]}

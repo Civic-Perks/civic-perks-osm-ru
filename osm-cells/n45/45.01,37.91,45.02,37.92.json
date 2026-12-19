@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.01,"west":37.91,"north":45.02,"east":37.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/236858061",45.01867,37.91868,"База запаса","barrier/wall"],["node/5631184117",45.01896,37.91592,"Садовый","highway/bus_stop"]]}

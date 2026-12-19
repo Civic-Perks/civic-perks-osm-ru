@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.61,"west":36.63,"north":56.62,"east":36.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/410648957",56.61305,36.63067,"МБОУ СОШ д. Вахонино","amenity/school"],["node/1795204703",56.61511,36.63969,"Искрино","highway/bus_stop"]]}

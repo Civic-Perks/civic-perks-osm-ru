@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.02,"west":61.01,"north":55.03,"east":61.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6606120140",55.02371,61.01761,"Мусорка","amenity/waste_disposal"],["node/3991774986",55.02412,61.01807,"Въезд","barrier/lift_gate"]]}

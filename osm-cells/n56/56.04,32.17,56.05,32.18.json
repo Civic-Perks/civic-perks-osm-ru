@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.04,"west":32.17,"north":56.05,"east":32.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10089506798",56.04321,32.17556,"Данилино","highway/bus_stop"],["way/589143581",56.04664,32.1754,"Данилино","landuse/residential"]]}

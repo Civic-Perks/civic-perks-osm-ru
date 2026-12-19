@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.86,"west":54.77,"north":57.87,"east":54.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2982279432",57.86824,54.77917,"","public_transport/stop_position"],["node/2982279435",57.86841,54.77917,"Очёр","highway/bus_stop"]]}

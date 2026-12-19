@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.54,"west":40.39,"north":45.55,"east":40.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/139613461",45.54327,40.39943,"Мирской","landuse/residential"],["node/2643697379",45.54712,40.39024,"К-100","emergency/fire_hydrant"]]}

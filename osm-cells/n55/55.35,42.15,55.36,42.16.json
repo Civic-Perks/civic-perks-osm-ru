@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.35,"west":42.15,"north":55.36,"east":42.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11622458122",55.35648,42.15897,"","amenity/drinking_water"],["way/1492165703",55.35908,42.15821,"Мотмосская школа","amenity/school"]]}

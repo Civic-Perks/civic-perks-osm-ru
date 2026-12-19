@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.09,"west":39.54,"north":46.1,"east":39.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11035842760",46.09052,39.54185,"ФАП","amenity/doctors"],["way/1188483458",46.09305,39.54989,"","man_made/pier"]]}

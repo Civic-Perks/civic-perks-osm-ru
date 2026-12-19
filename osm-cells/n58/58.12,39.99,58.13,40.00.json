@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.12,"west":39.99,"north":58.13,"east":40},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/148659555",58.12304,39.99951,"Лукино","landuse/residential"],["node/1305486882",58.1255,39.99958,"Лукино","highway/bus_stop"]]}

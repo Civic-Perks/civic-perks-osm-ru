@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.1,"west":45.96,"north":56.11,"east":45.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/384666539",56.10878,45.9642,"Лысая Гора","amenity/ferry_terminal"],["way/885500664",56.10886,45.96395,"","man_made/pier"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.13,"west":42.14,"north":50.14,"east":42.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2387858969",50.13518,42.1488,"","amenity/parking"],["way/1234566769",50.13552,42.14647,"","aeroway/helipad"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.36,"west":40.08,"north":56.37,"east":40.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10994345188",56.36035,40.08525,"","public_transport/stop_position"],["node/2316582044",56.36047,40.08528,"Тартышево","highway/bus_stop"]]}

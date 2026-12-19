@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.38,"west":32.21,"north":52.39,"east":32.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3651244819",52.38722,32.21121,"Ника","amenity/fuel"],["way/1095341054",52.38793,32.21309,"","amenity/parking"]]}

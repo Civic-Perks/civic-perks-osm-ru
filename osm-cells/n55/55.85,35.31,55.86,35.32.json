@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.85,"west":35.31,"north":55.86,"east":35.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1340241508",55.85683,35.31929,"Архангельское кладбище","landuse/cemetery"],["node/12397455512",55.85784,35.31972,"","amenity/parking"]]}

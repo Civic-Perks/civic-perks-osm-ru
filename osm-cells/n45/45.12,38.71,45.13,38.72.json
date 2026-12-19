@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.12,"west":38.71,"north":45.13,"east":38.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3686542729",45.12426,38.71145,"","man_made/water_tower"],["way/364615181",45.12461,38.71143,"Водозабор","landuse/industrial"]]}

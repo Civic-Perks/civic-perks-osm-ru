@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.5,"west":49.54,"north":53.51,"east":49.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8718502113",53.5001,49.54169,"Камера контроля скорости","highway/speed_camera"],["way/580873808",53.50331,49.54954,"","amenity/parking"]]}

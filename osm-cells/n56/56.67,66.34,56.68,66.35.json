@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.67,"west":66.34,"north":56.68,"east":66.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/320783800",56.67713,66.34141,"Метеостанция","landuse/industrial"],["node/1864065443",56.67937,66.34338,"Метеостанция","highway/bus_stop"]]}

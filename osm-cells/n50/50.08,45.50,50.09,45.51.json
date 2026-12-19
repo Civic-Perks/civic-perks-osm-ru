@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.08,"west":45.5,"north":50.09,"east":45.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2351935563",50.0814,45.50153,"Старая Николаевка","amenity/ferry_terminal"],["way/226351255",50.08143,45.50167,"","man_made/pier"]]}

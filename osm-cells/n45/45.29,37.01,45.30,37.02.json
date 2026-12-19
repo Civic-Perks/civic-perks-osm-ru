@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.29,"west":37.01,"north":45.3,"east":37.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3754109509",45.29514,37.01336,"","emergency/fire_hydrant"],["node/960125511",45.29523,37.01289,"Туапсинское топливо","amenity/fuel"]]}

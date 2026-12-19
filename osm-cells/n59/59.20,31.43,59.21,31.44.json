@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.2,"west":31.43,"north":59.21,"east":31.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5667710096",59.20225,31.43886,"Медпункт","amenity/doctors"],["way/1093280938",59.20437,31.43093,"СНТ \"Корабел\"","landuse/allotments"]]}

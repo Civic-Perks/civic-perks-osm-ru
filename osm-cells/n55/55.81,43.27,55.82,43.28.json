@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.81,"west":43.27,"north":55.82,"east":43.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/211682403",55.81237,43.27552,"Сергейцево","landuse/residential"],["node/13442376131",55.81389,43.27349,"","public_transport/stop_position"]]}

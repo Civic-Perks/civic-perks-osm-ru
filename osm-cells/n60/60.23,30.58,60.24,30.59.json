@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.23,"west":30.58,"north":60.24,"east":30.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3679497424",60.23071,30.58398,"","amenity/toilets"],["way/363820200",60.23079,30.58257,"","amenity/doctors"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.68,"west":35.58,"north":51.69,"east":35.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1805301698",51.68389,35.58721,"КПП","amenity/police"],["way/1306934682",51.68692,35.58344,"","man_made/pipeline"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.16,"west":33.15,"north":64.17,"east":33.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8727615519",64.16623,33.15844,"ФАП","amenity/clinic"],["node/8727615520",64.16627,33.15869,"","amenity/library"]]}

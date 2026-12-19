@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.19,"west":40,"north":47.2,"east":40.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/773605580",47.19283,40.00332,"Нижнеподпольное кладбище","landuse/cemetery"],["node/12383738907",47.19467,40.00708,"ФАП","amenity/doctors"]]}

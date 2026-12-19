@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.66,"west":29.79,"north":59.67,"east":29.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/908008141",59.66797,29.79313,"","amenity/vending_machine"],["way/1266390651",59.66805,29.7927,"РБП","amenity/fuel"]]}

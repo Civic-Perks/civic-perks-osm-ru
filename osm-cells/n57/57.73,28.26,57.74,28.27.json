@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.73,"west":28.26,"north":57.74,"east":28.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/118373357",57.73014,28.26764,"","amenity/parking"],["node/9901442817",57.73198,28.26914,"поворот на Великорецкое","highway/bus_stop"]]}

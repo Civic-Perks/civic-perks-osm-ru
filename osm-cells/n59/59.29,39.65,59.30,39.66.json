@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.29,"west":39.65,"north":59.3,"east":39.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5739526272",59.29071,39.6563,"","amenity/toilets"],["way/605047830",59.29084,39.65676,"Конный клуб \"Кентавр\"","landuse/farmyard"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.74,"west":49.63,"north":55.75,"east":49.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9311078532",55.74846,49.63573,"Меша","public_transport/stop_position"],["node/8325372710",55.7485,49.63548,"Меша","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.83,"west":43.21,"north":61.84,"east":43.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1754684958",61.83038,43.21047,"","amenity/post_office"],["node/1754623025",61.83279,43.21471,"Интернат","office/government"]]}

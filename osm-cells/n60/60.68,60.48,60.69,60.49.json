@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.68,"west":60.48,"north":60.69,"east":60.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1375696463",60.68864,60.48785,"АГНКС Газпром","amenity/fuel"],["way/1375696462",60.68894,60.48718,"Отвод к АГНКС","man_made/pipeline"]]}

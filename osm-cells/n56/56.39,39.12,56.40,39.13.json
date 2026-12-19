@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.39,"west":39.12,"north":56.4,"east":39.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2489137037",56.39247,39.12957,"","public_transport/stop_position"],["node/2489137036",56.39253,39.12965,"Шимохтино","highway/bus_stop"]]}

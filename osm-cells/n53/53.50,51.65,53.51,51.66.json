@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.5,"west":51.65,"north":53.51,"east":51.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1542851340",53.50088,51.65273,"Ерзовкское","landuse/cemetery"],["node/13300128528",53.50151,51.65977,"","public_transport/stop_position"]]}

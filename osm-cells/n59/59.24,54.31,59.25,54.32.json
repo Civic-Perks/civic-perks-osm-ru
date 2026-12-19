@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.24,"west":54.31,"north":59.25,"east":54.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10067608411",59.24099,54.3113,"ФАП","amenity/doctors"],["way/108285362",59.24143,54.3106,"Остров","landuse/residential"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.81,"west":79.66,"north":51.82,"east":79.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3171800099",51.81091,79.66664,"","amenity/atm"],["way/311507158",51.81166,79.66363,"Элеватор.","landuse/industrial"]]}

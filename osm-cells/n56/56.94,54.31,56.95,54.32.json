@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.94,"west":54.31,"north":56.95,"east":54.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3027822629",56.94551,54.31209,"Колонка","amenity/drinking_water"],["way/298829575",56.94743,54.31557,"","man_made/water_tower"]]}

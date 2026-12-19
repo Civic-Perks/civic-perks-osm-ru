@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.7,"west":37.51,"north":51.71,"east":37.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1658742094",51.70659,37.51804,"Каменогорский ФАП","amenity/hospital"],["way/250507717",51.70814,37.51925,"Р.Колодец","power/substation"]]}

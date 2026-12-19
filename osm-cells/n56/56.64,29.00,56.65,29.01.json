@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.64,"west":29,"north":56.65,"east":29.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/837632606",56.64005,29.00845,"Зехново","landuse/residential"],["node/8134176067",56.64124,29.0088,"Зехново","highway/bus_stop"]]}

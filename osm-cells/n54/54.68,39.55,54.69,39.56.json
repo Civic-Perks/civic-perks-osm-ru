@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.68,"west":39.55,"north":54.69,"east":39.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/331988281",54.68005,39.55972,"Змей Горыныч","amenity/fuel"],["node/1388224636",54.68208,39.55736,"Совхоз \"Рязанский\"","highway/bus_stop"]]}

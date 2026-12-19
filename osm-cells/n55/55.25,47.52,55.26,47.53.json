@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.25,"west":47.52,"north":55.26,"east":47.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6641612436",55.25842,47.52102,"","man_made/water_tower"],["way/965865548",55.25938,47.52056,"","amenity/hospital"]]}

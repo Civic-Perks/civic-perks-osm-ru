@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.49,"west":29.78,"north":57.5,"east":29.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7063384432",57.49604,29.78853,"","amenity/telephone"],["way/174653149",57.49873,29.7879,"Ямок","landuse/residential"]]}

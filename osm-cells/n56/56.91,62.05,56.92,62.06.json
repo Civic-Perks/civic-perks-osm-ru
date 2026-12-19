@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.91,"west":62.05,"north":56.92,"east":62.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/106877876",56.91109,62.05501,"Очистные сооружения","barrier/fence"],["node/2661587970",56.91174,62.05258,"","amenity/drinking_water"]]}

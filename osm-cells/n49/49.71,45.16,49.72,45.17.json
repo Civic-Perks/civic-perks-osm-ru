@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.71,"west":45.16,"north":49.72,"east":45.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/401771743",49.71131,45.16989,"GSM","man_made/tower"],["way/1456517437",49.71248,45.1677,"","amenity/parking"]]}

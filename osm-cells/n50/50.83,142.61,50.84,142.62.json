@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.83,"west":142.61,"north":50.84,"east":142.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/128686806",50.83271,142.61256,"Клуб Восход","building/yes"],["node/11281735988",50.83471,142.61081,"Восход","highway/bus_stop"]]}

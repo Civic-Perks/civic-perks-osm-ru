@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.36,"west":136.59,"north":49.37,"east":136.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1117285339",49.36031,136.59288,"Газопровод \"СХВ\"","man_made/cutline"],["node/5343351426",49.36999,136.59079,"","amenity/vehicle_ramp"]]}

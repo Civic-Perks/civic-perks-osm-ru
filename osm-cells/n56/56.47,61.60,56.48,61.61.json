@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.47,"west":61.6,"north":56.48,"east":61.61},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/97542162",56.47455,61.60972,"Покровская больница","amenity/hospital"],["node/5765243851",56.47645,61.60832,"","man_made/water_tower"]]}

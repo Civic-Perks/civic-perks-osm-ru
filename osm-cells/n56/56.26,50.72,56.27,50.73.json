@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.26,"west":50.72,"north":56.27,"east":50.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1193267261",56.26463,50.72056,"","amenity/car_wash"],["node/11076374281",56.26468,50.72284,"","public_transport/stop_position"]]}

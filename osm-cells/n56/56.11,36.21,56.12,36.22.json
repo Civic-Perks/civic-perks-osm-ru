@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.11,"west":36.21,"north":56.12,"east":36.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6463669785",56.11256,36.21489,"","amenity/nursing_home"],["way/105906855",56.11301,36.21548,"СНТ \"Исток\"","landuse/allotments"]]}

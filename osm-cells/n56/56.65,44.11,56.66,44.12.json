@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.65,"west":44.11,"north":56.66,"east":44.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2305257232",56.65365,44.11949,"","public_transport/stop_position"],["way/222724404",56.65977,44.11193,"Дрюково","landuse/residential"]]}

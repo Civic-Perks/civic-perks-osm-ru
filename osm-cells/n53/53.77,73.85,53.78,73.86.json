@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.77,"west":73.85,"north":53.78,"east":73.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1361342323",53.77881,73.85461,"Газпромнефть","amenity/fuel"],["way/321073595",53.77908,73.85543,"Шиномонтаж","building/yes"]]}

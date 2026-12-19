@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.38,"west":45.54,"north":43.39,"east":45.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7768313086",43.38252,45.54932,"Поликлиника 3","amenity/clinic"],["way/402805260",43.38345,45.54755,"Школа № 10","amenity/school"]]}

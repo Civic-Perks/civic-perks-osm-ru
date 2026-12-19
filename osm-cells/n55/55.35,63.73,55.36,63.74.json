@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.35,"west":63.73,"north":55.36,"east":63.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4068596545",55.35271,63.73062,"","public_transport/stop_position"],["node/10054473381",55.35283,63.73058,"Гладышево","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.18,"west":103.03,"north":54.19,"east":103.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1774765965",54.18125,103.03707,"Усть-Уда","amenity/ferry_terminal"],["way/572477608",54.18196,103.03589,"","man_made/pier"]]}

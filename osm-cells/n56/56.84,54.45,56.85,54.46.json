@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.84,"west":54.45,"north":56.85,"east":54.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/215546344",56.84912,54.45385,"","amenity/school"],["node/4721199987",56.8492,54.454,"","amenity/fire_station"]]}

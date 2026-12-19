@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.11,"west":39.84,"north":46.12,"east":39.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11272980340",46.11896,39.84612,"КПП","amenity/checkpoint"],["node/3568540899",46.11999,39.84383,"Нефтебаза ЗАО \"КОЛОС\"","amenity/fuel"]]}

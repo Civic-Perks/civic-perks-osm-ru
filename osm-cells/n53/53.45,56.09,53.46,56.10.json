@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.45,"west":56.09,"north":53.46,"east":56.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/217137199",53.45271,56.09089,"Смакаево","landuse/residential"],["node/2376720380",53.45576,56.09067,"Конечная","highway/bus_stop"]]}

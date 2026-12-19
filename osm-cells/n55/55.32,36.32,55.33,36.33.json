@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.32,"west":36.32,"north":55.33,"east":36.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2051623452",55.32346,36.3201,"Клин","highway/bus_stop"],["way/750095754",55.32935,36.32642,"СНТ Василиса","landuse/allotments"]]}

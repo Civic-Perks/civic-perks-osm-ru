@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.68,"west":44.2,"north":55.69,"east":44.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/60550732",55.68127,44.20714,"Маргуша","landuse/residential"],["node/767346048",55.68436,44.20634,"Маргуша","highway/bus_stop"]]}

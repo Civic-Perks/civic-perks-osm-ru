@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.19,"west":39.24,"north":44.2,"east":39.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1889372123",44.19234,39.24219,"Роснефть","amenity/fuel"],["way/179391696",44.19998,39.24207,"Асфальто-бетонный завод","landuse/industrial"]]}

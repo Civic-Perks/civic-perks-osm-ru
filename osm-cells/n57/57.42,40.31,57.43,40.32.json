@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.42,"west":40.31,"north":57.43,"east":40.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2623236557",57.42805,40.31823,"","man_made/tower"],["way/256684440",57.42825,40.31884,"Пожарная часть","amenity/fire_station"]]}

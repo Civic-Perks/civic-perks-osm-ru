@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.35,"west":59.54,"north":55.36,"east":59.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9050330497",55.35228,59.54975,"","amenity/water_point"],["way/102240971",55.35717,59.54616,"Черёмушки","landuse/allotments"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.48,"west":49.83,"north":53.49,"east":49.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12406859003",53.48231,49.8345,"На даче","amenity/cafe"],["way/231467113",53.48312,49.8386,"Прибрежное","landuse/cemetery"]]}

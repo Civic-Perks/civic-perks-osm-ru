@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.76,"west":45.54,"north":56.77,"east":45.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11223135762",56.76873,45.54947,"","public_transport/stop_position"],["node/7160362986",56.76879,45.54954,"Богородское","highway/bus_stop"]]}

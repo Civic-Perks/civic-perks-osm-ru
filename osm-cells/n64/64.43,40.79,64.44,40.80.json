@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.43,"west":40.79,"north":64.44,"east":40.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2541748070",64.4308,40.79309,"Проходная 3-ей очереди","highway/bus_stop"],["way/1079155339",64.43387,40.79496,"","man_made/pipeline"]]}

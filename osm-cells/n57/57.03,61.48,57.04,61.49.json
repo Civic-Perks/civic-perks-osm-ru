@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.03,"west":61.48,"north":57.04,"east":61.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/111295175",57.03243,61.48511,"АТП","landuse/industrial"],["node/4450106189",57.03318,61.48466,"Автосервис","shop/car_repair"]]}

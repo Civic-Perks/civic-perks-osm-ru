@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.1,"west":41.35,"north":56.11,"east":41.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4446682538",56.10249,41.35066,"","public_transport/stop_position"],["node/1886647635",56.10254,41.35084,"Бедрино","highway/bus_stop"]]}

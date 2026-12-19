@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.35,"west":39.13,"north":46.36,"east":39.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4104768312",46.35959,39.13045,"","emergency/fire_hydrant"],["way/1150146090",46.35999,39.13377,"МТФ","landuse/farmyard"]]}

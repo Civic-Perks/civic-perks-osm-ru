@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":63.63,"west":54.85,"north":63.64,"east":54.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6203353007",63.63834,54.85102,"Детская поликлиника","amenity/clinic"],["way/88658465",63.63963,54.85346,"Поликлиника","amenity/hospital"]]}

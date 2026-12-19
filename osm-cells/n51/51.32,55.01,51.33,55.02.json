@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.32,"west":55.01,"north":51.33,"east":55.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/330177307",51.32372,55.01618,"Кафе Салам","amenity/cafe"],["node/1376511175",51.32529,55.01576,"","amenity/fuel"]]}

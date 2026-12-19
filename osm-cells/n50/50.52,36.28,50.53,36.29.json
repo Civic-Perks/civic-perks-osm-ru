@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.52,"west":36.28,"north":50.53,"east":36.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4582284795",50.52158,36.28903,"Конечная 132","highway/bus_stop"],["way/500087484",50.52886,36.28119,"","amenity/fuel"]]}

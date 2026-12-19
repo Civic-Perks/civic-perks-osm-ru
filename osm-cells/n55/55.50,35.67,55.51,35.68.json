@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.5,"west":35.67,"north":55.51,"east":35.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/277513272",55.50305,35.67455,"Колоцкое кладбище","landuse/cemetery"],["node/9805667523",55.50347,35.67332,"","amenity/parking"]]}

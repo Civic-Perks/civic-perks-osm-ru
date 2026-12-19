@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.81,"west":48.07,"north":56.82,"east":48.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/397260796",56.81484,48.07692,"Пожарная часть №58","amenity/fire_station"],["node/6504603425",56.8177,48.07374,"","man_made/water_tower"]]}

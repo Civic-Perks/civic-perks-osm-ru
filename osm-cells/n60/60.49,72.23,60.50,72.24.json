@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.49,"west":72.23,"north":60.5,"east":72.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3078743717",60.49005,72.23712,"Столовая №30","amenity/fast_food"],["way/303509525",60.49015,72.23809,"","amenity/parking"]]}

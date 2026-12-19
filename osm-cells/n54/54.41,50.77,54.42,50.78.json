@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.41,"west":50.77,"north":54.42,"east":50.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/572510225",54.41337,50.77505,"","amenity/fuel"],["way/155414108",54.41578,50.77678,"База сельхозхимии","landuse/industrial"]]}

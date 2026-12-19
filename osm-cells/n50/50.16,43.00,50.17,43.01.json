@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.16,"west":43,"north":50.17,"east":43.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/356802010",50.16837,43.00946,"Рогожин","landuse/residential"],["node/9072047861",50.16975,43.00657,"","emergency/fire_hydrant"]]}

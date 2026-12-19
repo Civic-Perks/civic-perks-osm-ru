@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.67,"west":42.26,"north":55.68,"east":42.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3086350782",55.67063,42.26718,"","public_transport/stop_position"],["node/3086350783",55.67068,42.26709,"Коробково","highway/bus_stop"]]}

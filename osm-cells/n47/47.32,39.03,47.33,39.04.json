@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.32,"west":39.03,"north":47.33,"east":39.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13952481940",47.32201,39.03514,"","amenity/fuel"],["way/333235758",47.32279,39.03597,"ООО \"Велес-Агро\"","landuse/industrial"]]}

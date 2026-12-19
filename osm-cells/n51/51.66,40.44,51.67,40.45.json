@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.66,"west":40.44,"north":51.67,"east":40.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4191585717",51.66202,40.44306,"","amenity/telephone"],["node/3498044447",51.66593,40.44506,"Пады","highway/bus_stop"]]}

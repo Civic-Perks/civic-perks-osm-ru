@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.65,"west":38.59,"north":46.66,"east":38.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1308400569",46.65604,38.59434,"Кирпичный завод","landuse/industrial"],["node/4535230463",46.65605,38.59599,"Пост ДПС","amenity/police"]]}

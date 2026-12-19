@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.06,"west":39.59,"north":46.07,"east":39.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/305098749",46.06124,39.59827,"Кладбище","landuse/cemetery"],["node/4287540750",46.06766,39.59947,"","emergency/fire_hydrant"]]}

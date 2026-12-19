@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.38,"west":34.54,"north":51.39,"east":34.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/406926877",51.38011,34.54858,"Амбулатория","amenity/hospital"],["node/4089649972",51.38021,34.54849,"","amenity/pharmacy"]]}

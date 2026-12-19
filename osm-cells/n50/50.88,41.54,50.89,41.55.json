@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.88,"west":41.54,"north":50.89,"east":41.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3711689453",50.88049,41.5422,"Беспаловский","highway/bus_stop"],["node/4271440324",50.88097,41.5453,"","emergency/fire_hydrant"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.49,"west":67.64,"north":56.5,"east":67.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/771231148",56.49667,67.64013,"","amenity/parking"],["node/582851473",56.4976,67.64205,"Газпромнефть","amenity/fuel"]]}

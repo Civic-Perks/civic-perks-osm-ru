@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.49,"west":40.49,"north":51.5,"east":40.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5197770110",51.49105,40.49078,"Бродовое","highway/bus_stop"],["node/402576791",51.49184,40.49375,"Калина ойл","amenity/fuel"]]}

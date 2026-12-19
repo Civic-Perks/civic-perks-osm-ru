@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.48,"west":103.86,"north":52.49,"east":103.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2040066420",52.48259,103.86025,"ГК Память стр.","amenity/parking"],["way/193343652",52.48995,103.86772,"","emergency/yes"]]}

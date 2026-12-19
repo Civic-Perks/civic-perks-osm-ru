@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.08,"west":43.02,"north":45.09,"east":43.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3144260984",45.08657,43.02491,"","man_made/mast"],["way/330846174",45.08676,43.02398,"Транспорт","amenity/fuel"]]}

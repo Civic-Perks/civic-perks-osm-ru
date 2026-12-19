@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.35,"west":38.24,"north":54.36,"east":38.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3651013111",54.35138,38.24557,"ТНБ","amenity/fuel"],["way/161113022",54.35941,38.24959,"НефтеГазСтрой","landuse/industrial"]]}

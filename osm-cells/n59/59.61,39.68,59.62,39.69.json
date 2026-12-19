@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.61,"west":39.68,"north":59.62,"east":39.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12860440147",59.61197,39.68652,"","amenity/ferry_terminal"],["node/12860440146",59.61531,39.68734,"Лесозавод","highway/bus_stop"]]}

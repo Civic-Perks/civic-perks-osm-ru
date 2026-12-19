@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.63,"west":39.28,"north":45.64,"east":39.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9446936082",45.6379,39.28863,"","amenity/atm"],["way/878868579",45.63982,39.28718,"ПС 35кВ Очеретовая балка","barrier/fence"]]}

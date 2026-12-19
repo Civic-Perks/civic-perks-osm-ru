@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.22,"west":40.27,"north":48.23,"east":40.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5127170645",48.22475,40.27585,"Верхнеговейный","highway/bus_stop"],["node/8146529917",48.22849,40.27826,"ГАЗ","amenity/fuel"]]}

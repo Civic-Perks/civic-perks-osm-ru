@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.64,"west":66.24,"north":56.65,"east":66.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1866800440",56.64027,66.24935,"Враницкого","highway/bus_stop"],["way/755092074",56.64672,66.24257,"","amenity/parking"]]}

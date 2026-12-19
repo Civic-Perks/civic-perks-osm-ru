@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.34,"west":65.4,"north":56.35,"east":65.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9648259857",56.34321,65.4049,"Станичное","highway/bus_stop"],["way/581807788",56.34838,65.40286,"ТПК","amenity/fuel"]]}

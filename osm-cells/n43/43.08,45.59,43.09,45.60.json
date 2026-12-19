@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.08,"west":45.59,"north":43.09,"east":45.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1518456894",43.08905,45.5972,"","amenity/place_of_worship"],["node/11250985019",43.08949,45.59675,"ФАП Гойское","amenity/hospital"]]}

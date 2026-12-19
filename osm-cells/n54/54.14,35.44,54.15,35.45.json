@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.14,"west":35.44,"north":54.15,"east":35.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9202019791",54.14404,35.44541,"ФАП","amenity/doctors"],["node/9202019785",54.14473,35.44995,"Хотень","highway/bus_stop"]]}

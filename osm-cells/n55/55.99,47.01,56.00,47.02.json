@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.99,"west":47.01,"north":56,"east":47.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8228163976",55.99564,47.0158,"","amenity/parking"],["way/76998704",55.99712,47.01351,"Хачики","landuse/residential"]]}

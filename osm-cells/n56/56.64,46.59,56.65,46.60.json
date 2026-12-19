@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.64,"west":46.59,"north":56.65,"east":46.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12487866118",56.64844,46.59893,"","amenity/charging_station"],["node/3495121497",56.64869,46.59888,"","amenity/drinking_water"]]}

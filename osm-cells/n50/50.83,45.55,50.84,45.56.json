@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.83,"west":45.55,"north":50.84,"east":45.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4317087575",50.8304,45.55323,"Каменский","highway/bus_stop"],["node/4317087283",50.83044,45.55296,"","public_transport/stop_position"]]}

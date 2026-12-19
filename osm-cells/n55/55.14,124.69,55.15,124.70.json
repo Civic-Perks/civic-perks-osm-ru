@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.14,"west":124.69,"north":55.15,"east":124.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/111926974",55.14803,124.69269,"Склад ГСМ","landuse/industrial"],["node/11184981453",55.14977,124.69698,"Автобаза ТТС","highway/bus_stop"]]}

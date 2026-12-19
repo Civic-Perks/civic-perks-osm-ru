@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.12,"west":39.25,"north":55.13,"east":39.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/279812240",55.12843,39.25361,"","public_transport/platform"],["node/2453510861",55.12858,39.25334,"Новопокровское","highway/bus_stop"]]}

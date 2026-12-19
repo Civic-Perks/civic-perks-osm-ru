@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.9,"west":62.09,"north":56.91,"east":62.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/769080960",56.90607,62.09673,"Автомойка","amenity/car_wash"],["node/662529860",56.90708,62.09993,"Рудник","highway/bus_stop"]]}

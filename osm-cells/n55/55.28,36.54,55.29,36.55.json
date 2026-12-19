@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.28,"west":36.54,"north":55.29,"east":36.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6360397179",55.28183,36.54959,"Поляны","highway/bus_stop"],["way/97449164",55.28665,36.54115,"СТ «Поляна»","landuse/allotments"]]}

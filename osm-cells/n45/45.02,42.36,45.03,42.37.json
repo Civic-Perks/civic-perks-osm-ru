@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.02,"west":42.36,"north":45.03,"east":42.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1135172454",45.02045,42.36952,"Пром. база колхоза","landuse/farmyard"],["node/14321364577",45.02331,42.36753,"","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.11,"west":140.24,"north":49.12,"east":140.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/119407067",49.11019,140.24506,"Кладбище Ванино","landuse/cemetery"],["node/1281373247",49.11021,140.24774,"Кладбище","highway/bus_stop"]]}

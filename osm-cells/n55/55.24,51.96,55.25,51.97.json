@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.24,"west":51.96,"north":55.25,"east":51.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/239840374",55.24395,51.96933,"Поручиковская ООШ","amenity/school"],["node/5407407712",55.24443,51.96698,"","emergency/fire_hydrant"]]}

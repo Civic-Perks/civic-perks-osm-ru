@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.87,"west":58.08,"north":53.88,"east":58.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1382654929",53.87249,58.08595,"Серменево","highway/bus_stop"],["way/649433942",53.87762,58.08809,"","amenity/school"]]}

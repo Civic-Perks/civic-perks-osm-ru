@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.42,"west":83.55,"north":51.43,"east":83.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5112471901",51.42288,83.55381,"","amenity/fuel"],["node/5112471900",51.42295,83.55385,"СТО","shop/car_repair"]]}

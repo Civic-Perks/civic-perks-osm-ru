@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.77,"west":36.31,"north":51.78,"east":36.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13342590943",51.77836,36.31485,"","public_transport/stop_position"],["node/1315484313",51.77846,36.31487,"Кладбище","highway/bus_stop"]]}

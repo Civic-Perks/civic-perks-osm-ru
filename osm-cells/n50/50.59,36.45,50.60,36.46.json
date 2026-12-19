@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.59,"west":36.45,"north":50.6,"east":36.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/325726910",50.598,36.45142,"Юго-западное кладбище","landuse/cemetery"],["node/12769049727",50.59822,36.45374,"","amenity/drinking_water"]]}

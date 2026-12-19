@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.36,"west":48.3,"north":51.37,"east":48.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2237454466",51.36071,48.30052,"ЖКХ","highway/bus_stop"],["way/631768685",51.36852,48.30807,"Городское кладбище","landuse/cemetery"]]}

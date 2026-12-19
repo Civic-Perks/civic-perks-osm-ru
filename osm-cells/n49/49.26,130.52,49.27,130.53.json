@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.26,"west":130.52,"north":49.27,"east":130.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/522260421",49.26265,130.52467,"","amenity/parking"],["node/5087093609",49.26269,130.5247,"","amenity/vehicle_ramp"]]}

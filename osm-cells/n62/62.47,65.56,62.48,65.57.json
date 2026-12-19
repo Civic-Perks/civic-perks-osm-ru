@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.47,"west":65.56,"north":62.48,"east":65.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1620561858",62.47047,65.56004,"","amenity/fuel"],["way/1372034525",62.47571,65.56676,"Отвод к ГРС Сергино","man_made/pipeline"]]}

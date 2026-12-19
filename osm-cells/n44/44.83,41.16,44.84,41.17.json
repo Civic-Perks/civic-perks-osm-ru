@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.83,"west":41.16,"north":44.84,"east":41.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/310460701",44.83692,41.16133,"МОУ СОШ№21","amenity/school"],["node/3842528497",44.83759,41.16083,"ПВ-300 м3","emergency/water_tank"]]}

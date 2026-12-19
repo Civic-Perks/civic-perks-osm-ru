@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.49,"west":68.61,"north":58.5,"east":68.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/685295708",58.4951,68.61602,"Средняя школа","amenity/school"],["node/7589730611",58.49547,68.61972,"Нижние Аремзяны","highway/bus_stop"]]}

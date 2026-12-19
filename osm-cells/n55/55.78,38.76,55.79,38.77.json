@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.78,"west":38.76,"north":55.79,"east":38.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/202633070",55.78277,38.76944,"Здоровье","landuse/allotments"],["node/2111910873",55.7854,38.76009,"Лагерь","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.19,"west":29.78,"north":65.2,"east":29.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5430952849",65.19987,29.78822,"","amenity/toilets"],["way/1447233372",65.19989,29.78879,"Martinjoki","amenity/shelter"]]}

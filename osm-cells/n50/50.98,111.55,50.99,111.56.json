@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.98,"west":111.55,"north":50.99,"east":111.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1443710599",50.98644,111.55042,"Колонка","amenity/drinking_water"],["way/392700929",50.98909,111.55155,"","amenity/fire_station"]]}

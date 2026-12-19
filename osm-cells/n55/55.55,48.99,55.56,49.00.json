@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.55,"west":48.99,"north":55.56,"east":49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12005967872",55.55178,48.99332,"Гребени","amenity/ferry_terminal"],["way/649422480",55.55489,48.99012,"","man_made/pier"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.44,"west":61.88,"north":56.45,"east":61.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3457144151",56.44065,61.88732,"","amenity/car_wash"],["way/89538054",56.44099,61.88798,"ЖКХ","landuse/commercial"]]}

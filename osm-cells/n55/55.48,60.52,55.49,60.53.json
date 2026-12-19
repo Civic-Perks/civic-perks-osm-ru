@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.48,"west":60.52,"north":55.49,"east":60.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2951557766",55.48543,60.52399,"","amenity/toilets"],["way/291686562",55.4858,60.52211,"Медвежий угол","landuse/recreation_ground"]]}

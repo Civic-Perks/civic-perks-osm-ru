@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.34,"west":28.42,"north":57.35,"east":28.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13446580162",57.34005,28.42975,"","public_transport/stop_position"],["node/6779446092",57.34013,28.42972,"Городище","highway/bus_stop"]]}

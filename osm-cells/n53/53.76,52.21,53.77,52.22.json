@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.76,"west":52.21,"north":53.77,"east":52.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7035751475",53.76299,52.21977,"","amenity/bus"],["way/752980914",53.76626,52.21808,"Рысайкинское","landuse/cemetery"]]}

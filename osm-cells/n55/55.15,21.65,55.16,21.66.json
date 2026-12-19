@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.15,"west":21.65,"north":55.16,"east":21.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2602804277",55.15065,21.65632,"","public_transport/stop_position"],["node/9933389539",55.15075,21.65636,"Городково","highway/bus_stop"]]}

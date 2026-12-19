@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.32,"west":29.64,"north":60.33,"east":29.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1754773760",60.32562,29.64897,"","amenity/hunting_stand"],["way/176214401",60.32928,29.64731,"","man_made/cutline"]]}

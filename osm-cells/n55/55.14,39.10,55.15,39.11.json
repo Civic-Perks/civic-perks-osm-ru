@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.14,"west":39.1,"north":55.15,"east":39.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1835687780",55.14722,39.1082,"Афанасьево","highway/bus_stop"],["way/281529438",55.14725,39.10833,"","public_transport/platform"]]}

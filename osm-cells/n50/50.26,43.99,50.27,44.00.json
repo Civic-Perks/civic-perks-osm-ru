@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.26,"west":43.99,"north":50.27,"east":44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6535850581",50.26646,43.9949,"","man_made/mast"],["way/445918291",50.26803,43.99012,"","amenity/post_office"]]}

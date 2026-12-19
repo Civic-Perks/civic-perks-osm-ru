@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.7,"west":36.22,"north":56.71,"east":36.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2012837202",56.7025,36.22201,"Межево","public_transport/stop_position"],["way/945374889",56.70255,36.22205,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.67,"west":47.78,"north":55.68,"east":47.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7295312437",55.67102,47.78882,"","amenity/parking"],["way/765658689",55.67492,47.78467,"Казанский обвод","barrier/ditch"]]}

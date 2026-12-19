@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.32,"west":50.62,"north":55.33,"east":50.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8524428117",55.32451,50.62435,"Татнефть","amenity/fuel"],["node/11174744525",55.32483,50.62385,"","amenity/charging_station"]]}

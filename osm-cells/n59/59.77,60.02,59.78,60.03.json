@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.77,"west":60.02,"north":59.78,"east":60.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6567561890",59.77042,60.02169,"ГазЭкс","amenity/fuel"],["way/363470275",59.77294,60.02166,"Карпинское кладбище","landuse/cemetery"]]}

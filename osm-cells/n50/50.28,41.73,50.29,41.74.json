@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.28,"west":41.73,"north":50.29,"east":41.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/235831373",50.28664,41.73395,"Хорошенский","landuse/residential"],["node/4187544556",50.28921,41.73616,"","emergency/water_tank"]]}

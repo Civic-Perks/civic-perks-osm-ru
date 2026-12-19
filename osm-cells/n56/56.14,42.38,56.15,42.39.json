@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.14,"west":42.38,"north":56.15,"east":42.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6643205185",56.14648,42.38364,"","amenity/bus_station"],["way/179580008",56.14889,42.38425,"Новокосцы","landuse/residential"]]}

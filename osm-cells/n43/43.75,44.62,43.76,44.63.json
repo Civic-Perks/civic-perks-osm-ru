@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.75,"west":44.62,"north":43.76,"east":44.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/709023351",43.75316,44.62488,"Строй Дом","amenity/marketplace"],["node/4703550386",43.75347,44.62984,"СТО АвтоЕвропа","shop/car_repair"]]}

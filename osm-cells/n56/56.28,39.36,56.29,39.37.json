@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.28,"west":39.36,"north":56.29,"east":39.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2670540080",56.28225,39.36696,"Сосновая","highway/bus_stop"],["node/2670544421",56.28236,39.36037,"АГЗС","amenity/fuel"]]}

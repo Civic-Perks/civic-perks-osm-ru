@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.08,"west":52.55,"north":54.09,"east":52.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1514254842",54.08883,52.55195,"полиция","amenity/police"],["node/1514382416",54.08884,52.55119,"мчс","amenity/fire_station"]]}

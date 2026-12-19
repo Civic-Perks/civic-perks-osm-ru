@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.27,"west":41.09,"north":50.28,"east":41.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2051986624",50.27049,41.09825,"Дом Культуры","amenity/cinema"],["way/201379981",50.2742,41.09382,"МТФ","landuse/farmyard"]]}

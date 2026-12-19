@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.85,"west":38.2,"north":44.86,"east":38.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/523402620",44.85787,38.20099,"","amenity/fuel"],["node/5602486357",44.85817,38.20124,"","emergency/water_tank"]]}

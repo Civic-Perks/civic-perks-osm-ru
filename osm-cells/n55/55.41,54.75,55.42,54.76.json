@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.41,"west":54.75,"north":55.42,"east":54.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13703704762",55.41132,54.75852,"Лукойл","amenity/fuel"],["way/1394170323",55.41153,54.75846,"МФЗ 1207-й км","highway/rest_area"]]}

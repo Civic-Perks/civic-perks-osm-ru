@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.01,"west":69.1,"north":61.02,"east":69.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/248977981",61.01797,69.10516,"Электроподстанция","barrier/fence"],["node/5724788432",61.01953,69.10669,"","emergency/fire_hydrant"]]}

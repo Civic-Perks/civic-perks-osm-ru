@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.48,"west":41.91,"north":46.49,"east":41.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6634989186",46.48025,41.91396,"Остановка автобуса на Ростов","highway/bus_stop"],["way/1164852672",46.48443,41.91352,"","amenity/school"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.08,"west":33.06,"north":55.09,"east":33.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2266051905",55.08107,33.06759,"Пушкинский ФАП","amenity/doctors"],["way/684423971",55.08665,33.06964,"","amenity/school"]]}

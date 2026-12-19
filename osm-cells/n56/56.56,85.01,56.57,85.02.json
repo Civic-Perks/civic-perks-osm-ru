@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.56,"west":85.01,"north":56.57,"east":85.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2390794457",56.5684,85.0131,"Прокат квадроциклов","amenity/car_rental"],["way/230590069",56.56908,85.01434,"","amenity/cafe"]]}

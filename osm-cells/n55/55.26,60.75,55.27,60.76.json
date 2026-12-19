@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.26,"west":60.75,"north":55.27,"east":60.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6384915192",55.26066,60.75924,"Пирс 10","emergency/fire_hydrant"],["way/26516637",55.26915,60.75751,"Медиак","natural/water"]]}

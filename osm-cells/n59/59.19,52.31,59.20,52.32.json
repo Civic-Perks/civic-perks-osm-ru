@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.19,"west":52.31,"north":59.2,"east":52.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11285624856",59.19046,52.31763,"","public_transport/stop_position"],["node/2192078799",59.19051,52.31777,"Пещёра","highway/bus_stop"]]}

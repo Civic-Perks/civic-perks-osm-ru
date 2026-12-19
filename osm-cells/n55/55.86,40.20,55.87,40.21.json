@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.86,"west":40.2,"north":55.87,"east":40.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7464684634",55.86792,40.20333,"","emergency/siren"],["node/7464684635",55.86805,40.20322,"","amenity/telephone"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.09,"west":41.02,"north":45.1,"east":41.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2317483299",45.09333,41.02614,"","amenity/place_of_worship"],["way/222806602",45.09988,41.02177,"МТФ","landuse/industrial"]]}

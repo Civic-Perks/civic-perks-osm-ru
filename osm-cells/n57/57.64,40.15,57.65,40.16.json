@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.64,"west":40.15,"north":57.65,"east":40.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1152523522",57.64562,40.15975,"","amenity/telephone"],["way/148585221",57.64574,40.15944,"Новая","landuse/residential"]]}

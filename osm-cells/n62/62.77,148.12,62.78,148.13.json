@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.77,"west":148.12,"north":62.78,"east":148.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/969947957",62.77075,148.12885,"Сусуманская ЦРБ","amenity/hospital"],["node/8829635498",62.77129,148.12731,"ЦРБ","highway/bus_stop"]]}

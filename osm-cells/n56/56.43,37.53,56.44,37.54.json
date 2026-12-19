@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.43,"west":37.53,"north":56.44,"east":37.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12737008386",56.43422,37.53116,"","amenity/parking"],["way/294944828",56.43486,37.53345,"Орудьевское кладбище","barrier/wall"]]}

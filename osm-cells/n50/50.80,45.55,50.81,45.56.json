@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.8,"west":45.55,"north":50.81,"east":45.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4317087260",50.80007,45.55126,"Меловое","highway/bus_stop"],["node/4317087476",50.80009,45.55102,"","public_transport/stop_position"]]}

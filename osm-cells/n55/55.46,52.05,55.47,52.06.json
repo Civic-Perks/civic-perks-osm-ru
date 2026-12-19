@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.46,"west":52.05,"north":55.47,"east":52.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/674995561",55.4667,52.05055,"","amenity/place_of_worship"],["node/5393827922",55.46843,52.05127,"","emergency/fire_hydrant"]]}

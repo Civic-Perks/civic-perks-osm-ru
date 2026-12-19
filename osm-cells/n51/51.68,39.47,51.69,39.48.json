@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.68,"west":39.47,"north":51.69,"east":39.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/281138939",51.68791,39.47642,"Полигон ТБО","landuse/landfill"],["node/1608339153",51.68793,39.47027,"TwoNP","amenity/fuel"]]}

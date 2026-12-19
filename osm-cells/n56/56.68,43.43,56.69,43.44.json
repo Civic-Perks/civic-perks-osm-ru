@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.68,"west":43.43,"north":56.69,"east":43.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2794798936",56.68111,43.43408,"","amenity/parking"],["way/98150073",56.68375,43.43675,"Левобережная","power/substation"]]}

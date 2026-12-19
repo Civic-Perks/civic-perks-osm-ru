@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.37,"west":70.34,"north":60.38,"east":70.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/322556447",60.37508,70.3461,"Электроподстанция","power/substation"],["node/3294521652",60.37915,70.34881,"","man_made/tower"]]}

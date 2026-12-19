@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.63,"west":43.33,"north":50.64,"east":43.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/458653961",50.63374,43.33986,"новое кладбище","landuse/cemetery"],["node/4248318337",50.63383,43.33199,"","emergency/fire_hydrant"]]}

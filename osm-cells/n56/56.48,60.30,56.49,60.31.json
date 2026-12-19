@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.48,"west":60.3,"north":56.49,"east":60.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/44088346",56.48655,60.30526,"СТ \"Надежда\"","landuse/allotments"],["node/4679491851",56.48984,60.30093,"сад Надежда","highway/bus_stop"]]}

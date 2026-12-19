@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.13,"west":45.32,"north":43.14,"east":45.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2456645277",43.13029,45.32812,"","amenity/hospital"],["way/237790114",43.13951,45.32487,"","amenity/grave_yard"]]}

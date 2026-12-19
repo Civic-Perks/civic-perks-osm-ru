@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.72,"west":39.14,"north":56.73,"east":39.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/45906860",56.72008,39.14977,"Кабанское","landuse/residential"],["node/2486484369",56.72119,39.14682,"","public_transport/stop_position"]]}

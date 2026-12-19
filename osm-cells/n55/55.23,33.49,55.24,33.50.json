@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.23,"west":33.49,"north":55.24,"east":33.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2266051589",55.23583,33.49585,"Николо-Погореловский ФАП","amenity/doctors"],["way/637261951",55.2362,33.49413,"Школа","building/yes"]]}

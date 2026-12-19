@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.29,"west":41.45,"north":57.3,"east":41.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10859868932",57.29375,41.45161,"","public_transport/stop_position"],["way/167107742",57.29433,41.45492,"Бродки","landuse/residential"]]}

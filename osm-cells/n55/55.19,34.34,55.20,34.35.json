@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.19,"west":34.34,"north":55.2,"east":34.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5088337589",55.19025,34.34059,"","amenity/drinking_water"],["way/720012504",55.19567,34.34946,"Графит","power/substation"]]}

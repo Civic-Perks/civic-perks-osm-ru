@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":67.68,"west":53.15,"north":67.69,"east":53.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5340717979",67.68106,53.1511,"","amenity/parking"],["way/866981166",67.68127,53.15346,"Кладбище п. Искателей","landuse/cemetery"]]}

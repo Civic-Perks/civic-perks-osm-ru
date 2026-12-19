@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":67.56,"west":64.1,"north":67.57,"east":64.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1461946333",67.56292,64.10801,"По требованию","highway/bus_stop"],["way/743623579",67.56656,64.10103,"","aeroway/helipad"]]}

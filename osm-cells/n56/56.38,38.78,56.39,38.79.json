@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.38,"west":38.78,"north":56.39,"east":38.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/169986416",56.38589,38.78237,"Новое кладбище","landuse/cemetery"],["node/9497752326",56.38958,38.78515,"Луч","highway/bus_stop"]]}

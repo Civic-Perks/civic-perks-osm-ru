@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.13,"west":39.82,"north":45.14,"east":39.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/171070108",45.13601,39.82196,"Полевой стан","landuse/farmyard"],["node/3120330431",45.1365,39.82231,"ТП 755","power/substation"]]}

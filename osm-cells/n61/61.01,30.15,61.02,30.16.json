@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.01,"west":30.15,"north":61.02,"east":30.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8361206563",61.01364,30.1514,"ДРСУ","highway/bus_stop"],["node/12294699648",61.01369,30.15146,"ДРСУ","public_transport/stop_position"]]}

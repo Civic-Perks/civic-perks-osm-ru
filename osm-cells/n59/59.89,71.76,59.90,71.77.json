@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.89,"west":71.76,"north":59.9,"east":71.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9588070817",59.89549,71.76361,"ПП 38 Соровское мр.","amenity/bus_station"],["way/704963893",59.8982,71.76406,"","aeroway/helipad"]]}

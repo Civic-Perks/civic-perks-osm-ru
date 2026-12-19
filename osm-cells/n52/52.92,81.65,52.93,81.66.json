@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.92,"west":81.65,"north":52.93,"east":81.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4479920455",52.92273,81.65828,"","amenity/fuel"],["way/437530161",52.92288,81.65861,"нефтебаза","landuse/industrial"]]}

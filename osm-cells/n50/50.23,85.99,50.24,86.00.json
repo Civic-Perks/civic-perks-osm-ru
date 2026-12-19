@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.23,"west":85.99,"north":50.24,"east":86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6408331541",50.23041,85.9923,"","man_made/tower"],["node/6408331322",50.23161,85.99329,"Фельдшерско-акушерский пункт","amenity/doctors"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.05,"west":40.88,"north":45.06,"east":40.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3415774766",45.05454,40.88898,"ПВ-250 м.куб.","emergency/water_tank"],["way/221936736",45.05569,40.88956,"зерноток","landuse/industrial"]]}

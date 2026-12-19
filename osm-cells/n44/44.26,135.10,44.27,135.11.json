@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.26,"west":135.1,"north":44.27,"east":135.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/152019283",44.26031,135.10878,"Шоссейная улица","emergency/yes"],["node/10705850284",44.26409,135.10982,"Гарнизонная","highway/bus_stop"]]}

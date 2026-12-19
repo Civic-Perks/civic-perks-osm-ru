@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.23,"west":45.38,"north":53.24,"east":45.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2651590848",53.23677,45.38539,"Роснефть","amenity/fuel"],["node/1417541363",53.23702,45.38497,"","public_transport/stop_position"]]}

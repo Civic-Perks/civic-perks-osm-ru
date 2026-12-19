@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.04,"west":44.43,"north":56.05,"east":44.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/76482263",56.04562,44.43305,"","public_transport/stop_position"],["node/2190225074",56.04608,44.43349,"Лита-ойл","amenity/fuel"]]}

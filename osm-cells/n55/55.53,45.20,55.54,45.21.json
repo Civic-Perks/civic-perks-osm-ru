@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.53,"west":45.2,"north":55.54,"east":45.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7008883209",55.53262,45.20314,"","amenity/parking"],["way/542986682",55.53616,45.20821,"Камаяк","landuse/recreation_ground"]]}

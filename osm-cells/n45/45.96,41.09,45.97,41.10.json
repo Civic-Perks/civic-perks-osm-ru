@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.96,"west":41.09,"north":45.97,"east":41.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7385502512",45.96099,41.09166,"Сбербанк","amenity/bank"],["node/3180274961",45.96125,41.09298,"К-150","emergency/fire_hydrant"]]}

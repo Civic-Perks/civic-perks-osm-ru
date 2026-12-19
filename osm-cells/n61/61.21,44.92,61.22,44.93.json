@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.21,"west":44.92,"north":61.22,"east":44.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5791872150",61.21785,44.92461,"","amenity/telephone"],["way/603574637",61.21877,44.92503,"Бородинская","landuse/residential"]]}

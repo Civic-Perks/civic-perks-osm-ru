@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.49,"west":40.82,"north":49.5,"east":40.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1555056984",49.49549,40.82672,"Зубрилинское кладбище","landuse/cemetery"],["node/2950716790",49.49933,40.82751,"","emergency/yes"]]}

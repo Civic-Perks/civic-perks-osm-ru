@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.69,"west":30.49,"north":65.7,"east":30.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1252510622",65.69119,30.49483,"","amenity/telephone"],["way/361270690",65.69495,30.49442,"","man_made/pier"]]}

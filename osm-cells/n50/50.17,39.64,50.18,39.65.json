@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.17,"west":39.64,"north":50.18,"east":39.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/321950725",50.17358,39.64338,"Придонская","landuse/industrial"],["node/2441298931",50.17597,39.64843,"АГНКС Метан","amenity/fuel"]]}

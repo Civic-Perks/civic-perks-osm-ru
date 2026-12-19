@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.25,"west":46.42,"north":52.26,"east":46.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/360770469",52.25761,46.42972,"Столовая","amenity/fast_food"],["node/3651108329",52.25865,46.42551,"СТО Форсаж","shop/car_repair"]]}

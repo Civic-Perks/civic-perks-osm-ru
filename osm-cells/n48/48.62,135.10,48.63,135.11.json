@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.62,"west":135.1,"north":48.63,"east":135.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/426966112",48.62581,135.10339,"Лодочная станция №16","leisure/marina"],["node/7954315515",48.62642,135.10205,"","amenity/ferry_terminal"]]}

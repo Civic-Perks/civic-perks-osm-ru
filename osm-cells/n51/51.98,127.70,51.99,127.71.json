@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.98,"west":127.7,"north":51.99,"east":127.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/77439005",51.98417,127.70934,"Битумка","landuse/construction"],["node/11177366566",51.98682,127.70162,"ДКиС","highway/bus_stop"]]}

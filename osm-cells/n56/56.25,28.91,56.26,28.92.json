@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.25,"west":28.91,"north":56.26,"east":28.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/854255011",56.25029,28.91551,"Галузино","landuse/residential"],["node/2930846741",56.25045,28.91659,"ФАП д.Галузино","amenity/doctors"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.71,"west":46.77,"north":51.72,"east":46.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/582866986",51.71132,46.77006,"Маркс","amenity/bus_station"],["way/261326522",51.71166,46.77013,"Автостанция","building/yes"]]}

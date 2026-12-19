@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.43,"west":82.48,"north":53.44,"east":82.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/513937599",53.43828,82.48942,"полигон ТБО","landuse/landfill"],["node/5022058082",53.43998,82.48264,"","man_made/water_tower"]]}

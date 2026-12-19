@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.02,"west":30.09,"north":56.03,"east":30.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/219899717",56.02692,30.09948,"Куракино","landuse/residential"],["node/2933729308",56.02725,30.09808,"Куракино","highway/bus_stop"]]}

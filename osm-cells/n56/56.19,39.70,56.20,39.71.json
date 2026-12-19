@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.19,"west":39.7,"north":56.2,"east":39.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6831634968",56.19709,39.70992,"","public_transport/stop_position"],["node/3501869233",56.19717,39.70995,"Юрино","highway/bus_stop"]]}

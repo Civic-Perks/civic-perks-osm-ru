@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.24,"west":46.76,"north":61.25,"east":46.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5590579170",61.24038,46.76195,"","amenity/drinking_water"],["node/2011109125",61.24245,46.76203,"Станция Лименда","highway/bus_stop"]]}

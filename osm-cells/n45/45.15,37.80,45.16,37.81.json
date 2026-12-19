@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.15,"west":37.8,"north":45.16,"east":37.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/247091798",45.15957,37.80238,"Школа №22","amenity/school"],["node/4620297020",45.15989,37.8044,"","emergency/fire_hydrant"]]}

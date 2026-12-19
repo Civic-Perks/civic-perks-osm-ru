@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.39,"west":41.03,"north":64.4,"east":41.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/252471720",64.39448,41.03695,"Бор","landuse/residential"],["node/4915119125",64.39479,41.03611,"","amenity/telephone"]]}

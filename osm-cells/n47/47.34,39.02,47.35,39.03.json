@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.34,"west":39.02,"north":47.35,"east":39.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10821296041",47.34047,39.02485,"","amenity/drinking_water"],["way/333033660",47.34525,39.02684,"Ферма","landuse/farmyard"]]}

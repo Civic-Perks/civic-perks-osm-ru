@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.37,"west":28.14,"north":59.38,"east":28.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6264553288",59.37547,28.14583,"NJK","amenity/recycling"],["way/1266427178",59.3765,28.14928,"","amenity/parking"]]}

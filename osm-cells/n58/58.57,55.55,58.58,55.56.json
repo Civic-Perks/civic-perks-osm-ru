@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.57,"west":55.55,"north":58.58,"east":55.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8566364017",58.57068,55.55474,"Остановка Посер","amenity/bus_station"],["way/852687260",58.57479,55.55359,"","man_made/pier"]]}

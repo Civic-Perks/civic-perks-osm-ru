@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.59,"west":39.34,"north":46.6,"east":39.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4271279272",46.59028,39.34499,"","emergency/water_tank"],["way/227188202",46.59194,39.34844,"Шкуринское кладбище","landuse/cemetery"]]}

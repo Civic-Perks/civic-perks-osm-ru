@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.55,"west":37.45,"north":55.56,"east":37.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4318595103",55.55973,37.45443,"","amenity/parking"],["way/156921349",55.55997,37.45181,"Сосенское кладбище","landuse/cemetery"]]}

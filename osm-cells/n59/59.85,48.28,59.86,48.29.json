@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.85,"west":48.28,"north":59.86,"east":48.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/443269095",59.85028,48.28327,"","amenity/fire_station"],["way/914463684",59.85458,48.28073,"Детский сад","amenity/kindergarten"]]}

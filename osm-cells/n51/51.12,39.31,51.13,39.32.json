@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.12,"west":39.31,"north":51.13,"east":39.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/74004644",51.12308,39.31353,"Новозадонский","landuse/residential"],["node/2460064553",51.12466,39.31069,"","man_made/water_tower"]]}

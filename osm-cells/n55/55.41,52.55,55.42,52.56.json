@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.41,"west":52.55,"north":55.42,"east":52.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4603648217",55.41792,52.55707,"Шигаево","highway/bus_stop"],["node/306403049",55.41797,52.55723,"","public_transport/stop_position"]]}

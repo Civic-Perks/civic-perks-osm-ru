@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.06,"west":140.26,"north":49.07,"east":140.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2308984566",49.066,140.26006,"Котельная","power/generator"],["way/169788539",49.0676,140.26588,"Тисс","landuse/industrial"]]}
