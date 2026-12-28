@@ -1,1 +1,1 @@
-{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60,"west":37.32,"north":60.01,"east":37.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/841712534",60.00073,37.32745,"ФАП","building/yes"]]}
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60,"west":37.32,"north":60.01,"east":37.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/841712534",60.0008,37.3275,"ФАП","building/yes"]]}

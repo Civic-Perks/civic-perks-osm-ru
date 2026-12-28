@@ -1,1 +1,1 @@
-{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.08,"west":43.56,"north":56.09,"east":43.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/129289818",56.08795,43.56332,"","amenity/fuel"]]}
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.08,"west":43.56,"north":56.09,"east":43.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/129289818",56.0879,43.56328,"","amenity/fuel"]]}

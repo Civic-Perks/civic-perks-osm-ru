@@ -6,7 +6,7 @@ the point, the name and the tag pair that draws it.
 
 - 3,327,213 places in 362 part(s) of this repository
 - 323,564 cities, towns, villages and hamlets in 41 file(s) under `cities/`
-- 377,008 transport stops and 0 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
+- 377,008 transport stops and 27,369 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
